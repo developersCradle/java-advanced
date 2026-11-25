@@ -79,7 +79,7 @@ align="center">
 </div>
 
 0. What is going to be happening, when the `Hello.class` get's loaded into JVM!
-1. In this chapter, we will discuss, what is:
+1. In **this chapter**, we will discuss, what is:
     - **Class Loader**!
     - **Bytecode Verifier**!
 
@@ -92,9 +92,10 @@ align="center">
     />
 </div>
 
-1. `Hello.class` is loaded into memory using the **Class Loader**!
+1. Is `Hello.class` being accessed first time that case, this is loaded into memory using the **Class Loader**!
     - It checks if it follows the **Well Formed** standard!
-        - The code could be compiled by malicious compiler, there is extra step!  
+        - Why is that, when **code is compiled**, there is also **check**!
+            - The code could be compiled by malicious compiler, there is extra step!  
 
 <div 
 align="center">
@@ -108,7 +109,7 @@ align="center">
     - Those are initialized with the **default values**!
 2. The class is getting files/classes loaded, which are **referred** from this `Hello.java` class!
 3. Final step is to **initialize variables**, from those default values!
-4. This **whole process** is called `Loading` and its done by the **Class Loader**!
+4. This **whole process** is called `Loading` and its done by the component **Class Loader**!
     - **Class Loader** will go looking for the `.class` from the **classpath**!
         - If it's found, it will load that bytecode into memory!
             - In the end of it will be creating **Class Object**. 
@@ -128,10 +129,10 @@ align="center">
 </div>
 
 1. Next step after `Loading` is `Linking`!
-    - First step is the **Verification**!
+    - First step is the **Verification**! This is done, component **Byte Code Verification**!
     - Second step is the **Preparation**!
     - Third step is the **Resolution**!
-2. This **third** step is called `Dynamic Linking`, since it's done in runtime!
+2. This **third** step is **called** `Dynamic Linking`, since it's done in **runtime**!
 
 <div 
 align="center">
@@ -141,14 +142,20 @@ align="center">
     />
 </div>
 
-1. Initialization step is going initialize the default values, with the user defined values! 
+1. Initialization step is going initialize the **default values**, with the **user defined values**! 
 
 > [!NOTE]
-> 📝 Before a class is initialized, its superclass must be initialized first. 📝 
+> 📝 Before a **class** is initialized, its **superclass** must be **initialized first**. 📝 
 
-- An interface is initialized when one of its initialization-triggering actions occurs.
+- The **order**, which the initialization takes place:
+    - Superclass initialization → Subclass initialization → Object creation.
 
-- todo check this one, for different interfaces checks.
+- An `interface` is **initialized** when one of its initialization-triggering actions occurs.
+    > **Important:** Initializing an interface does not automatically initialize **its parent** interfaces. However, when a class is initialized, its superinterfaces that declare default methods are initialized first (including relevant superinterfaces in the hierarchy).
+
+
+- From the **JLS** specification:
+    > When a class is initialized, its superclasses are initialized (if they have not been previously initialized), as well as any superinterfaces (§8.1.5) that declare any default methods (§9.4.3) (if they have not been previously initialized). Initialization of an interface does not, of itself, cause initialization of any of its superinterfaces.
 
 # Class Loading. ✅
 
@@ -172,9 +179,9 @@ align="center">
     />
 </div>
 
-1. If the **class** or the **interface** is loaded, it is being checked if its already on the **heap** at point `1.1`!
+1. If the **class** or the **interface** is loaded, it is being **checked** if its already on the **heap** at point `1.1`!
     - If it is on the heap, the **class object** returns from the heap!    
-2. If it's **not found** in the **heap**, it is used to find the **Parent Delegation Model** to find `.class`!
+2. If it's **not found** in the **heap**, it is used to find the `Parent Delegation Model` to find `.class`!
 3. The **Class** `obj.` will be created in the **JVM's memory**, heap. 
     - A raw file on a disk cannot be used directly by Java code;
 4. If the `.class` have not been found, the `ClassNotFoundException` is **thrown**!
@@ -188,11 +195,15 @@ align="center">
     />
 </div>
 
-1. Java multiple **Class Loaders**, which allows to load classes from different locations (repositories/folders) independently.
-
+1. Java multiple **Class Loaders**, which allows to load classes from **different locations** (repositories/folders) independently. 
+    - This is **JVM implementation**!
+- 1.1 - **Extension ClassLoader** is the **older name** for what is now called the **Platform ClassLoader** in **Java 9** and **later**. 
+    - This is implemented by the **Java platform developers**!
 2. **Application Class Loader** is to load classes, which the developer **usually develop**!
+    - This is implemented by the **Java platform developers**!
 3. We can load **Custom Class Loaders** which are defined by the developers!
-4. The Delegation (**Bottom to Top**): Instead of looking at its own files, that bottom loader immediately delegates the task upward to its parent, which delegates to its parent, all the way up to the Bootstrap **ClassLoader** at the top.
+    - Implemented by the **Java developers** (you or third-party developers)!
+4. The Delegation (**Bottom to Top**): Instead of looking at its own files, that bottom loader immediately delegates the task upward to its parent, which delegates to its parent, all the way up to the Bootstrap **ClassLoader** at the **top**.
 
 <div 
 align="center">
@@ -206,6 +217,9 @@ align="center">
 1. From **JVM** perspective the **upper level** repositories are **more trustworthy**, than the **lower ones**!
     - This affects to the security checks that are performed later!
         - These are **Java's** official libraries that have been **already checked** and **defined libraries**!
+2. There will be security checks on the **Application Class Loader**!
+    - Those, which are more upper in the diagram, they are not needed to be check!
+
 <div 
 align="center">
     <img 
@@ -215,11 +229,12 @@ align="center">
     />
 </div>
 
-1. **Classes are loaded** when in following cases:
+1. **Classes are loaded** when in **following cases**:
     - When there is `new` **instance** is created!
     - Invoking the **static method**!
     - **Accessing static** fields!
-        - **Exceptions** are the **compile-time** constant!
+        - **Notice**, that accessing compile time classes will not load class!
+            - are not `2.` **Exceptions** are the **compile-time** constant!
     - **Subclass** is loaded!
     - Classes are loaded when they **run** from the command line!
     - Classes are loaded from the **reflection**!

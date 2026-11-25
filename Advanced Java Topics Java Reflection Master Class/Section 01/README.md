@@ -1,10 +1,10 @@
-# Section 01: Introduction to Reflection.
+# Section 01: Introduction to Reflection. ✅
 
 Introduction to Reflection.
 
 # What I Learned.
 
-# Introduction to
+# Introduction to. ✅
 
 <div align="center">
     <img src="topicsForTheLecture.PNG"  alt="java reflection course" width="500"/>
@@ -195,7 +195,7 @@ public class CarTest {
     <img src="summary.PNG"  alt="java reflection course" width="500"/>
 </div>
 
-# Reflection API Gateway & Wildcards.  
+# Reflection API Gateway & Wildcards. ✅
 
 <div align="center">
     <img src="WeWillFigureOut.PNG"  alt="java reflection course" width="500"/>
@@ -389,7 +389,7 @@ class MyClass {
     <img src="summary2.PNG"  alt="java reflection course" width="500"/>
 </div>
 
-# Reflection API Gateway in Practice.  
+# Reflection API Gateway in Practice. ✅
 
 <div align="center">
     <img src="weWIllStudyThese.PNG"  alt="java reflection course" width="500"/>

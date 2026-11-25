@@ -11,7 +11,7 @@ Bonus Chapter.
         <img 
         src="Method_Binding_Intro.PNG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>
 
@@ -22,7 +22,7 @@ Bonus Chapter.
         <img 
         src="Method_Binding.PNG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>
 
@@ -35,7 +35,7 @@ Bonus Chapter.
         <img 
         src="Method_Signature_Binding.PNG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>
 
@@ -50,7 +50,7 @@ Bonus Chapter.
         <img 
         src="Method_Implementation_Binding.PNG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>
 
@@ -65,7 +65,7 @@ Bonus Chapter.
         <img 
         src="Static_Vs_Instance.PNG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>
 
@@ -77,7 +77,7 @@ Bonus Chapter.
         <img 
         src="Fields_Are_Early_Binded.PNG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>
 
@@ -449,6 +449,6 @@ SourceFile: "UserTest.java"
         <img 
         src="Websites_And_Social_Media_Groups_To_Follow.JPG"  
         alt="Java JVM course!" 
-        width="400"
+        width="500"
         />
 </div>

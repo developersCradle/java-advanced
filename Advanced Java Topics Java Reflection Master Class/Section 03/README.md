@@ -1,4 +1,4 @@
-# Section 03: Inspection of Fields & Arrays.
+# Section 03: Inspection of Fields & Arrays. ✅
 
 Inspection of Fields & Arrays.
 

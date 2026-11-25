@@ -1,4 +1,4 @@
-# Section 05: Methods Discovery & Invocation.
+# Section 05: Methods Discovery & Invocation. ✅
 
 Methods Discovery & Invocation.
 

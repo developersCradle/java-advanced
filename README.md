@@ -2,27 +2,41 @@
 
 We are using following structure:
 
-<p align="center">
+<p 
+align="center">
     <img
-     src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
+    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
     alt="Jackson quick start json serialization with java made easy caption!"
-    style="width:1600px;height:120px;"/>
+    style="width:1600px;height:120px;"
+    />
 </p> 
-<p align="center">
+<p 
+align="center">
     <img
     id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
     alt="Jackson quick start json serialization with java made easy description!"
-    style="width:590px; height:160px;" />
+    style="width:590px; height:160px;"
+    />
 </p>
 
 -->
 
-<p align="center">
-    <img id="studying" src="Java_Advanced_Caption.png" width="900" height="140">
+<p 
+align="center">
+    <img 
+    id="studying" 
+    src="Java_Advanced_Caption.png" 
+    width="900" height="140"
+    />
 </p>
 
-<p align="center">
-    <img src="Java_Karate_Kid__Repository_Graphics.png" alt="Java Karate Kid Graphic!" width="500" height="350"><br>
+<p 
+align="center">
+    <img 
+    src="Java_Karate_Kid_Repository_Graphics.png" 
+    alt="Java Karate Kid Graphic!" 
+    width="500" height="350"
+    /><br>
     Attempt to study <b>Java</b> itself! Some things which are <b>related</b> to advanced level!
 </p>
 
@@ -30,8 +44,13 @@ We are using following structure:
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
-<p align="center">
-    <img id="Advanced Java Topics: Java Reflection - Master Class" src="Advanced_Java_Topics_Java_Reflection_Master_Class_caption.png" style="height: 110px; width: 900px;">
+<p 
+align="center">
+    <img 
+    src="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption.png" 
+    id="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption" 
+    style="height: 110px; width: 900px;"
+    />
 </p>
 
 ![Advanced Java Topics: Java Reflection - Master Class]( Advanced%20Java%20Topics%20Java%20Reflection%20Master%20Class%20desc.png)
@@ -83,7 +102,10 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 
 <p align="center">
-    <img id="Modern Java Mastering Features from Java 8 to Java 21" src="Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Caption.png" style="height: 90px; width: 900px;">
+    <img 
+    id="Modern_Java_Mastering_Features_From_Java_8_to_Java_21?trk=public_profile_see-credential" src="Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Caption.png"
+    style="height: 90px; width: 900px;"
+    />
 </p>
 
 ![Modern Java Mastering Features from Java 8 to Java 21](Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Description.PNG)
@@ -92,8 +114,7 @@ All course material from *Modern Java Mastering Features from Java 8 to Java 21*
 
 > During a live technical demonstration at **Evitec Solutions**, I was asked to solve a puzzle involving a Java problem that required clean data processing logic. Under normal circumstances, it was a problem perfectly suited for **Java Streams**, but the pressure of the live session caused me to overlook that approach.
 >
->That moment became a turning point. It pushed me to deeply pursue a course on `Modern Java`, where I strengthened my understanding of streams, functional patterns, and expressive problem-solving techniques. The experience helped me regain confidence and sharpen my ability to apply the right abstractions even in high-pressure situations.<br><br>
-~ *DevelopersCradle*
+> That moment became a turning point. It pushed me to deeply pursue a course on `Modern Java`, where I strengthened my understanding of streams, functional patterns, and expressive problem-solving techniques. The experience helped me regain confidence and sharpen my ability to apply the right abstractions even in high-pressure situations.<br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -191,15 +212,17 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p align="center">
     <img
-     src="Refactoring into Chain of Responsibility from Legacy Code caption.png"
-    alt="Refactoring into Chain of Responsibility from Legacy Code Caption"
-    style="width:1600px;height:110px;"/>
+    src="Refactoring into Chain of Responsibility from Legacy Code caption.png"
+    alt="Refactoring into chain of responsibility from legacy code caption"
+    style="width:1600px;height:110px;"
+    />
 </p>
 
 <p align="center">
     <img src="Refactoring into Chain of Responsibility from Legacy Code desc.PNG"
-    alt="Refactoring into Chain of Responsibility from Legacy Code Description"
-    style="width:690px" />
+    alt="Refactoring into chain of responsibility from legacy code description"
+    style="width:690px" 
+    />
 </p>
 
 All course material from *Refactoring into Chain of Responsibility from Legacy Code* by **Włodek Krakowski**
@@ -243,13 +266,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 - [ ] todo.
 
 <p align="center">
+    <img
+    src="Java_Best_Practices_Improve_Your_Java_Coding_Standards_Caption.jpg"
+    alt="Refactoring into chain of responsibility from legacy code caption!"
+    style="width:1600px;height:110px;"
+    />
+</p>
 
-# Java Best Practices: Improve Your Java Coding Standards.
-
-<p>
+<p align="center">
     <img src="Java_Best_Practices_Improve_Your_Java_Coding_Standards_Description.JPG"
-    alt="Java Design Patterns & SOLID Design Principles desc Description"
-    style="width:690px" />
+    alt="Java best practices improve your java coding standards description!"
+    style="width:690px"
+    />
 </p>
 
 All course material from *Java Best Practices: Improve Your Java Coding Standards* by **Adrian Wiech**!
@@ -259,8 +287,10 @@ All course material from *Java Best Practices: Improve Your Java Coding Standard
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
-<!-- add this comment later 
-This repository is made with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#), therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️ -->
+<!-- 
+add this comment later 
+This repository is made with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#), therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️ 
+-->
 
 [Course at Udemy](https://www.udemy.com/course/java-best-practices/). 
 
@@ -312,11 +342,9 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 All course material from *Java Collections from basics to Advanced* by **HeadEasy Labs**!
 
-> I once interviewed with 🌤️**Vaisala**🌤️ for the *Observation Network Manager NM10* role, where the technical discussion went deep into data structures and their operations. Although I was told beforehand that there was no particular need to prepare, the technical discussion turned out to be quite challenging. 🐟
+> I was once interviewed with 🌤️**Vaisala**🌤️ for the *Observation Network Manager NM10* role, where the technical discussion went deep into data structures and their operations. The interview challenged my understanding of trees, graphs, and time–space trade-offs in ways I hadn’t fully experienced before. Although I was told beforehand that there was no particular need to prepare, the technical discussion turned out to be quite challenging. [Project](https://www.vaisala.com/en/products/weather-environmental-sensors/observation-network-manager-nm10). 🐟
 >
-> The interview challenged my understanding of trees, graphs, and time–space trade-offs in ways I hadn’t fully experienced before. [Project](https://www.vaisala.com/en/products/weather-environmental-sensors/observation-network-manager-nm10). 🐟
->
-> Although I **wasn’t** selected for the position, the experience became a turning point. **It drove me** to truly internalize the concepts through a deep dive into *Java Collections from basics to Advanced*, strengthening both my problem-solving approach and technical confidence for future challenges. 🐟
+> Although I **wasn’t** selected for the position, the experience became a turning point. **It drove me** to truly internalize the concepts through a deep dive 𝘋𝘢𝘵𝘢 𝘚𝘵𝘳𝘶𝘤𝘵𝘶𝘳𝘦𝘴 𝘢𝘯𝘥 𝘈𝘭𝘨𝘰𝘳𝘪𝘵𝘩𝘮𝘴 𝘶𝘴𝘪𝘯𝘨 𝘑𝘢𝘷𝘢, strengthening both my problem-solving approach and technical confidence for future challenges. 🐟 
 >
 > Looking back, that interview taught me something valuable: never underestimate the fundamentals, even when you're told there's no need to prepare. 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -438,7 +466,7 @@ align="center">
 - [x] [Chapter 01](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Application%20Performance%20Tuning%20and%20Memory%20Management/Section%2001#chapter-01---introduction) - Introduction. ✅
 - [ ] [Chapter 02](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Application%20Performance%20Tuning%20and%20Memory%20Management/Section%2002/README.md#section-02-just-in-time-compilation-and-the-code-cache) - Just In Time Compilation and the Code Cache. ⚠️ In progress! ⚠️
 - [ ] [Chapter 03](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Application%20Performance%20Tuning%20and%20Memory%20Management/Section%2003#chapter-03-selecting-the-jvm) - Selecting the JVM.
-- [ ] [Chapter 04](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Application%20Performance%20Tuning%20and%20Memo ry%20Management/Section%2004/README.md#chapter-04-how-memory-works-the-stack-and-the-heap) - How memory works: the stack and the heap.
+- [ ] [Chapter 04](#) - How memory works: the stack and the heap.
 - [ ] [Chapter 05](#) - Passing objects between methods.
 - [ ] [Chapter 06](#) - Memory exercise.
 - [ ] [Chapter 07](#) - Escaping References.
@@ -607,17 +635,16 @@ align="center">
 
 #### Progress/Curriculum.
 
-- [x] [Section 01](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2001#chapter-01---background--a-high-level-overview-on-jvm-) - Background ~ A High-level Overview on JVM. ✅
-- [x] [Section 02](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2002/README.md#chapter-02---introduction-) - Lifetime of a Type. ✅
-- [x] [Section 03](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2003/README.md#chapter-03---reflection-) - Reflection. ✅
-- [x] [Section 04](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2004#chapter-04---jvm-memory-garbage-collection-and-bytecode-instructions-) - JVM Memory, Garbage Collection, and Bytecode Instructions. ✅
-- [x] [Section 05](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2005#chapter-05---strings--jvm-) - Strings & JVM. ✅
-- [x] [Section 06](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2006#chapter-06---bonus-chapter-) - Bonus Chapter. ✅
+- [x] [Section 01](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2001#chapter-01---background--a-high-level-overview-on-jvm-) - Background ~ A High-level Overview on JVM. ✅
+- [x] [Section 02](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2002#chapter-02---introduction-) - Lifetime of a Type. ✅
+- [x] [Section 03](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2003#chapter-03---reflection-) - Reflection. ✅
+- [x] [Section 04](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2004#chapter-04---jvm-memory-garbage-collection-and-bytecode-instructions-) - JVM Memory, Garbage Collection, and Bytecode Instructions. ✅
+- [x] [Section 05](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2005#chapter-05---strings--jvm-) - Strings & JVM. ✅
+- [x] [Section 06](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2006#chapter-06---bonus-chapter-) - Bonus Chapter. ✅
 
 #### Additional stuff.
 
 - [ ] After this answer, the questions from Sony!
-- todo Chapter 06 - Bonus Chapter.
 
 <details>
 
