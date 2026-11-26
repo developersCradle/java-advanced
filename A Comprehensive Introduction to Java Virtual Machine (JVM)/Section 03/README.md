@@ -176,47 +176,45 @@ align="center">
 > [!TIP]
 > 💡 This exists primarily for historical reasons (older versions of Java didn't support `.class` literals for primitive types) and for consistency when using older reflection APIs. 💡
 
-- Link to the [notes](12_6_supplementary_notes.pdf), notes for those:
+- Link to the [notes](https://github.com/developersCradle/java-advanced/blob/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2003/12_6_supplementary_notes.pdf), notes for those:
+    - Array Element Type Notations.
+        - The document lists the single-character codes used for each data type:
+            - boolean: Z
+            - byte: B
+            - char: C
+            - class or interface: Lclassname; (e.g., Ljava.lang.String;)
+            - double: D
+            - float: F
+            - int: I
+            - long: J
+            - short: S
+    - Example we can load the class types `Class.forName("[D");`!
+        ````Java
+                    // 1. Array of primitive double ([D)
+                    Class<?> doubleArrClass = Class.forName("[D");
+                    System.out.println("Type: " + doubleArrClass.getName()); 
+                    // Output: [D
 
-- Array Element Type Notations.
-    - The document lists the single-character codes used for each data type:
-        - boolean: Z
-        - byte: B
-        - char: C
-        - class or interface: Lclassname; (e.g., Ljava.lang.String;)
-        - double: D
-        - float: F
-        - int: I
-        - long: J
-        - short: S
+                    // 2. Array of primitive int ([I)
+                    Class<?> intArrClass = Class.forName("[I");
+                    System.out.println("Type: " + intArrClass.getName()); 
+                    // Output: [I
 
-- Example we can load the class types `Class.forName("[D");`!
-    ````Java
-                // 1. Array of primitive double ([D)
-                Class<?> doubleArrClass = Class.forName("[D");
-                System.out.println("Type: " + doubleArrClass.getName()); 
-                // Output: [D
+                    // 3. Array of primitive boolean ([Z)
+                    Class<?> booleanArrClass = Class.forName("[Z");
+                    System.out.println("Type: " + booleanArrClass.getName()); 
+                    // Output: [Z
 
-                // 2. Array of primitive int ([I)
-                Class<?> intArrClass = Class.forName("[I");
-                System.out.println("Type: " + intArrClass.getName()); 
-                // Output: [I
+                    // 4. Array of a reference type/class ([Lclassname;)
+                    Class<?> stringArrClass = Class.forName("[Ljava.lang.String;");
+                    System.out.println("Type: " + stringArrClass.getName()); 
+                    // Output: [Ljava.lang.String;
 
-                // 3. Array of primitive boolean ([Z)
-                Class<?> booleanArrClass = Class.forName("[Z");
-                System.out.println("Type: " + booleanArrClass.getName()); 
-                // Output: [Z
-
-                // 4. Array of a reference type/class ([Lclassname;)
-                Class<?> stringArrClass = Class.forName("[Ljava.lang.String;");
-                System.out.println("Type: " + stringArrClass.getName()); 
-                // Output: [Ljava.lang.String;
-
-                // 5. Multi-dimensional array (e.g., int[][])
-                Class<?> multiIntArrClass = Class.forName("[[I");
-                System.out.println("Type: " + multiIntArrClass.getName()); 
-                // Output: [[I
-    ````
+                    // 5. Multi-dimensional array (e.g., int[][])
+                    Class<?> multiIntArrClass = Class.forName("[[I");
+                    System.out.println("Type: " + multiIntArrClass.getName()); 
+                    // Output: [[I
+        ````
 
 # Demo: Reflection. ✅
 
@@ -229,7 +227,11 @@ open="true">
 <b>Coding Exercise 01 Simulate Basic Unit Testing Framework! My Answer!</b> </summary>
 
 <div align="center">
-    <img src="Multithreaded_Exercise_Coding_Exercise_02.PNG"  alt="Java threads." width="600"/>
+    <img 
+    src="Multithreaded_Exercise_Coding_Exercise_02.PNG"  
+    alt="Java threads." 
+    width="600"
+    />
 </div>
  
 ```Java

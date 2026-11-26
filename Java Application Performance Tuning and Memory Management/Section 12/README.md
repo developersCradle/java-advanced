@@ -1,15 +1,20 @@
-# Chapter 12 - Monitoring the Heap.
+# Chapter 12 - Monitoring the Heap. ✅
 
 Monitoring the Heap.
 
 # What I learned.
 
-# What is a soft leak?
+# What is a soft leak? ✅
 
 - We will be visualizing how the **JVM** is reserving the memory!
 
-<div align="center">
-    <img src="Memory_Leak.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Memory_Leak.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. The memory leaks should **not be** possible:
@@ -206,8 +211,13 @@ public class CustomerHarness {
 
 - Let's restrict the **memory usage** and try again:
 
-<div align="center">
-    <img src="Java_Leak_Breakingdown.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Java_Leak_Breakingdown.gif"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. One can see the out of memory expection! The error below:
@@ -234,10 +244,13 @@ Exception: java.lang.OutOfMemoryError thrown from the UncaughtExceptionHandler i
 Exception: java.lang.OutOfMemoryError thrown from the UncaughtExceptionHandler in thread "main"
 ````
 
-
-
-<div align="center">
-    <img src="Memory_Leak_Is_Being_Fixed.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Memory_Leak_Is_Being_Fixed.gif"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. We can see the **steady memory** release being happening!
@@ -289,31 +302,45 @@ public class CustomerManager {
 ````
 </details>
 
-
-# Introducing (J)VisualVM.
+# Introducing (J)VisualVM. ✅
 
 - Let's find out, why this is out of memory!
 
 - Official site to [download](https://visualvm.github.io/?utm_source=chatgpt.com)!
     - Example below of the **VisualVM**!
 
-<div align="center">
-    <img src="VisualVM.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="VisualVM.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 	
-<div align="center">
-    <img src="Monitoring_Tab.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Monitoring_Tab.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. We are interested in this **Heap Size** tab!
 
-<div align="center">
-    <img src="Heap_Size_Is_Getting_Released.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Heap_Size_Is_Getting_Released.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. We can see that the **GC** is releasing the memory!
 
-# Monitoring the size of the heap over time.
+# Monitoring the size of the heap over time. ✅
 
 - Lets the increase the **Heap Size**, for testing the **VisualVM**!
 
@@ -322,8 +349,13 @@ public class CustomerManager {
 
 - We can run experiment with this `-Xmx50m` JVM parameters! We can see in the end application is going to crash in the end!
 
-<div align="center">
-    <img src="Java_Leak_Hating.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Java_Leak_Hating.gif"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. Furthermore, we can see that **JVM** is releasing the memory!
@@ -375,8 +407,7 @@ public class CustomerManager {
 ````
 </details>
 
-
-# Fixing the problem and checking the heap size.
+# Fixing the problem and checking the heap size. ✅
 
 - The following line will be **responsible** for **removing the customers**!
 	- `ProcessCustomerTask processTask = new ProcessCustomerTask(cm); // This is for removing!`
@@ -411,8 +442,13 @@ public class CustomerManager {
 
 - The `synchronized` (customers) **block guarantees** that only **one thread** at a time executes that section for the same customers object.
 
-<div align="center">
-    <img src="Memory_Leak_Is_Being_Fixed.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Memory_Leak_Is_Being_Fixed.gif"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. We can see the **steady memory** release being happening!

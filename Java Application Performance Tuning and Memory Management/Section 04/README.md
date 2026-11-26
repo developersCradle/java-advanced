@@ -1,13 +1,18 @@
-# Chapter 04: How memory works: the stack and the heap.
+# Chapter 04: How memory works: the stack and the heap. ✅
 
 How memory works - the stack and the heap.
 
 # What I learned.
 
-# Introduction - the structure of Java's memory.
+# Introduction - the structure of Java's memory. ✅
 
-<div align="center">
-    <img src="Java_Memory.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+    src="Java_Memory.PNG"  
+    alt="Java threads." 
+    width="700"
+    />
 </div>
 
 - Knowing the **garbage collection** is important for performance!
@@ -17,10 +22,15 @@ How memory works - the stack and the heap.
 
 - This will be simplified image of **JVM** memory system. Its more complex!
 
-# How the stack works.
+# How the stack works. ✅
 
-<div align="center">
-    <img src="Java_Memory_Picture.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+    src="Java_Memory_Picture.PNG"  
+    alt="Java threads." 
+    width="700"
+    />
 </div>
 
 1. The Stack:
@@ -29,10 +39,15 @@ How memory works - the stack and the heap.
     - Stack is managed by **JVM**.
     - In general **JVM** knows when to get rid of data from the **Stack**.
 
-# How the heap works.
+# How the heap works. ✅
 
-<div align="center">
-    <img src="The_Stack_How_It_Works_In_JVM.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img
+    src="The_Stack_How_It_Works_In_JVM.gif" 
+    alt="Java threads." 
+    width="700"
+    />
 </div>
 
 1. When ever data is pushed into the stack, It's pushed into the **top** of the stack!
@@ -44,8 +59,13 @@ How memory works - the stack and the heap.
 
 - Let's check how the **stack** works in example:
 
-<div align="center">
-    <img src="The_Example_Stack.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+    src="The_Example_Stack.PNG"  
+    alt="Java threads." 
+    width="700"
+    />
 </div>
 
 1. We will be considering this case, only with **primitives**. Example the `int` not the `Integer`.
@@ -54,8 +74,13 @@ How memory works - the stack and the heap.
 Add example here
 ````
 
-<div align="center">
-    <img src="The_Example_Stack.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+    src="The_Example_Stack.PNG"  
+    alt="Java threads." 
+    width="700"
+    />
 </div>
 
 1. Application starts at the Main method. `args` is pushed firstly to stack!
@@ -64,4 +89,4 @@ Add example here
 - TOdo jäin tuohon gif animaaatio teko ohjeisiin.
 
 
-# The heap and the stack together - an example.
+# The heap and the stack together - an example. ✅

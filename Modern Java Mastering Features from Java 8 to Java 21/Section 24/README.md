@@ -1,4 +1,4 @@
-# Section 24: Sealed Classes/Interfaces.
+# Section 24: Sealed Classes/Interfaces. ✅
 
 Sealed Classes/Interfaces.
 

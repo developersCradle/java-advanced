@@ -1,25 +1,25 @@
-# Section 11: Concurrent Collections in depth. 
+# Section 11: Concurrent Collections in depth. ✅
 
 Concurrent Collections in depth.
 
 # What I Learned.
 
-# Section introduction.
+# Section introduction. ✅
 
-# Need of Concurrent Collections.
+# Need of Concurrent Collections. ✅
 
-# ConcurrentModificationException.
+# ConcurrentModificationException. ✅
 
-# How Concurrent Collection Solved the problems.
+# How Concurrent Collection Solved the problems. ✅
 
-# ConcurrentHashMap Hierarchy and Methods.
+# ConcurrentHashMap Hierarchy and Methods. ✅
 
-# ConcurrentHashMap internal Implementation.
+# ConcurrentHashMap internal Implementation. ✅
 
-# ConcurrentHashMap in Multi-threading Environment.Program Demo.
+# ConcurrentHashMap in Multi-threading Environment.Program Demo. ✅
 
-# CopyOnWriteArrayList.
+# CopyOnWriteArrayList. ✅
 
-# CopyOnWriteArraySet.
+# CopyOnWriteArraySet. ✅
 
-# Summary.
+# Summary. ✅

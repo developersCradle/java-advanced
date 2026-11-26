@@ -1,4 +1,4 @@
-# Section 14: Streams API - Terminal Operations. 
+# Section 14: Streams API - Terminal Operations. ✅
 
 Streams API - Terminal Operations.
 

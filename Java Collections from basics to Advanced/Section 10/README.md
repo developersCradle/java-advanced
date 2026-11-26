@@ -1,20 +1,30 @@
-# Section 10: Maps & Trees in Depth - Working and its implementation classes. 
+# Section 10: Maps & Trees in Depth - Working and its implementation classes. ✅
 
 Maps & Trees in Depth - Working and its implementation classes.
 
 # What I Learned.
 
-# Map Introduction.
+# Map Introduction. ✅
 
-<div align="center">
-    <img src="Map_Interface.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Map_Interface.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Map Interface** introduction!
     - This is represented object in **key-value** pair!
 
-<div align="center">
-    <img src="Introduction_Map_Interface.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Introduction_Map_Interface.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. There is **key** and **values**!
@@ -29,17 +39,22 @@ Maps & Trees in Depth - Working and its implementation classes.
     - We just explore everything here.
     - Todo these one, if needed!
     
-# Hashing.
+# Hashing. ✅
 
 - We will be going hashing.
     - How its implemented.
     - Why its important!
 
 > [!IMPORTANT]
-> When **overridden**, both `hashcode()` and the `equal()` should be implemented in same time!
+> ⚠️ When **overridden**, both `hashcode()` and the `equal()` should be implemented in same time! ⚠️
 
-<div align="center">
-    <img src="Hashing.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Hashing.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Hashing** is a function that, when we will provide it with **object**, this will gives the address of an **hash** for that table
@@ -52,16 +67,26 @@ Maps & Trees in Depth - Working and its implementation classes.
 6. When there is **two**, same index being created. There is ❌**collision**❌
     - In this case there will be **Linked List** created, for store both values!
 
-# HashMap – Introduction.
+# HashMap – Introduction. ✅
 
-<div align="center">
-    <img src="Introduction_Map_HashMap.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Introduction_Map_HashMap.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be discussing **HashMap**!
 
-<div align="center">
-    <img src="HashMap.JPG"  alt="Java Collections from basics to Advanced Course!" width="500" id="hashmap_properties"/>
+<div 
+align="center">
+    <img 
+    src="HashMap.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500" 
+    />
 </div>
 
 1. **HashMap** is implementing the `Map` interface! 
@@ -79,8 +104,13 @@ Maps & Trees in Depth - Working and its implementation classes.
     - `2.7` Best choice for **search operations**.
         - Since this is using the **hashing**!
 
-<div align="center">
-    <img src="HashMap_Hashing.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashMap_Hashing.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Hashing** is used to store data!
@@ -2687,10 +2717,15 @@ public class HashMap<K,V> extends AbstractMap<K,V>
 ```
 </details>
 
-# HashMap – Internal Working.
+# HashMap – Internal Working. ✅
 
-<div align="center">
-    <img src="HashMap_Hierarchy_As_Reminder.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashMap_Hierarchy_As_Reminder.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. As reminder, we will be using the `HashMap` implementation class, which implements the `Map` interface!
@@ -2722,16 +2757,26 @@ public class HashMap<K,V> extends AbstractMap<K,V>
 
 - Printing the values from `HashMap`.
 
-<div align="center">
-    <img src="HashMap_Popilated_And_Printed.gif"  alt="Java Collections from basics to Advanced Course!" width="600"/>
+<div 
+align="center">
+    <img 
+    src="HashMap_Popilated_And_Printed.gif"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="600"
+    />
 </div>
 
 1. You can see those elements are **printed**, and their order is not in **order** like in point `2.1`!
 
 - We will explore the how the **HashMap** looks inside!
 
-<div align="center">
-    <img src="HashMap_Debugging.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashMap_Debugging.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We can **explore** the `next`. Since there is no other **elements** in this **Node**, it is `null`.
@@ -2744,48 +2789,53 @@ public class HashMap<K,V> extends AbstractMap<K,V>
         hashMap.put("Ea", 10);
 ````
 
-<div align="center">
-    <img src="HashMap_Debugging_Having_Samle_Hash_Code.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashMap_Debugging_Having_Samle_Hash_Code.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Since there **two** same **hash code**, they get stored in the **same bucket** and the `next` get reference to it!
 
-# Difference Between HashMap and HashTable.
+# Difference Between HashMap and HashTable. ✅
 
-# LinkedHashMap.
+# LinkedHashMap. ✅
 
 > [!NOTE]  
-> **LinkedHashMap**:
+> 📝 **LinkedHashMap**: 📝
 >   - Duplicates are **not allowed!**
 
-# IdentityHashMap.
+# IdentityHashMap. ✅
 
 > [!NOTE]  
-> **IdentityHashMap**:
+> 📝 **IdentityHashMap**: 📝
 >   - Duplicates are **not allowed!**
 
-# WeakHashMap.
+# WeakHashMap. ✅
 
 > [!NOTE]  
-> **WeakHashMap**:
+> 📝 **WeakHashMap**: 📝
 >   - Duplicates are **not allowed!**
 
-# SortedMap.
+# SortedMap. ✅
 
 > [!NOTE]  
-> **SortedMap**:
+> 📝 **SortedMap**: 📝
 >   - Duplicates are **not allowed!**
 
-# NavigableMap.
+# NavigableMap. ✅
 
 > [!NOTE]  
-> **NavigableMap**:
+> 📝 **NavigableMap**: 📝
 >   - Duplicates are **not allowed!**
 
-# TreeMap.
+# TreeMap. ✅
 
 > [!NOTE]  
-> **TreeMap**:
->   - Searching **hash** (lookup) is `O(1)` on average!
+>  📝 **TreeMap**: 📝
+>   - Searching **hash** (lookup) is `O(1)` on average! 
 
-# Summary.
+# Summary. ✅

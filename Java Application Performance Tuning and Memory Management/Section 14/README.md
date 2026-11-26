@@ -1,4 +1,4 @@
-# Chapter 14 - Generational Garbage Collection.
+# Chapter 14 - Generational Garbage Collection. ✅
 
 Generational Garbage Collection.
 

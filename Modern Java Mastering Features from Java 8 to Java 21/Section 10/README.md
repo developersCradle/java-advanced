@@ -1,17 +1,22 @@
-# Section 10: Streams API. 
+# Section 10: Streams API. ✅
 
 Streams API.
 
 # What I Learned.
 
-# Introduction to Streams.
+# Introduction to Streams. ✅
 
-<div align="center">
-    <img src="streamApi.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="streamApi.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
-# How Stream API works?
+# How Stream API works? ✅
 
-# Comparing Streams vs Collections.
+# Comparing Streams vs Collections. ✅
 
-# Lab: How to debug Stream Operations?
+# Lab: How to debug Stream Operations? ✅

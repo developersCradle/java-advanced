@@ -1,4 +1,4 @@
-# Section 15: Streams API - Parallel Processing. 
+# Section 15: Streams API - Parallel Processing. ✅
 
 Streams API - Parallel Processing.  
 

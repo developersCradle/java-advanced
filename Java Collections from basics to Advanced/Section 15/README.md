@@ -1,4 +1,4 @@
-# Section 15: Thank you! 
+# Section 15: Thank you!  ✅
 
 Thank you!
 

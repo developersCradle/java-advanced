@@ -1,4 +1,4 @@
-# Section 12: Streams API - Factory Methods.
+# Section 12: Streams API - Factory Methods. ✅
 
 Streams API - Factory Methods.
 

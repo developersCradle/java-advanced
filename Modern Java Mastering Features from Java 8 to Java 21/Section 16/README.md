@@ -1,4 +1,4 @@
-# Section 16: Optional.
+# Section 16: Optional. ✅
 
 Optional.
 
@@ -9,7 +9,7 @@ Optional.
 
 #### Old code:
 
-````
+````Java
 if (obj == null) {
     return null;
 }
@@ -29,7 +29,7 @@ return first;
 
 #### Refactored code:
 
-````
+````Java
 return Optional.ofNullable(obj)
                .map(MyObj::getName)
                .map(Name::getFirst)
@@ -46,7 +46,7 @@ return Optional.ofNullable(obj)
 
 #### Old code:
 
-````
+````Java
 String city = null;
 if (user != null && user.getAddress() != null) {
     city = user.getAddress().getCity();
@@ -55,7 +55,7 @@ if (user != null && user.getAddress() != null) {
 
 #### Refactored code:
 
-````
+````Java
 String city = Optional.ofNullable(user)
                       .map(User::getAddress)
                       .map(Address::getCity)
@@ -71,7 +71,7 @@ String city = Optional.ofNullable(user)
 
 #### Old code:
 
-````
+````Java
 String firstName = null;
 if (obj != null) {
     Name name = obj.getName();
@@ -83,7 +83,7 @@ if (obj != null) {
 
 #### Refactored code:
 
-````
+````Java
 String firstName = Optional.ofNullable(obj)
                            .map(MyObj::getName)
                            .map(Name::getFirst)
@@ -96,12 +96,17 @@ String firstName = Optional.ofNullable(obj)
 
 </details>
 
-# Introduction to Optional.
+# Introduction to Optional. ✅
 
 - [The source code for the chapter](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/optional/OptionalExample.java).
 
-<div align="center">
-    <img src="introductionToOptionals.PNG"  alt="java advanced" width="600"/>
+<div 
+align="center">
+    <img 
+    src="introductionToOptionals.PNG" 
+    alt="java advanced" 
+    width="600"
+    />
 </div>
 
 1. `Optional` is to represent the `non-null` value.
@@ -110,7 +115,7 @@ String firstName = Optional.ofNullable(obj)
 
 - **Example** of use case, where we can have `null` value, but we have **some** value:
 
-````
+````Java
     public static String getStudentName(){
 
         Student student = StudentDataBase.studentSupplier.get();
@@ -127,7 +132,7 @@ String firstName = Optional.ofNullable(obj)
 <summary id="Exmample of the Student database" open="false"> <b>StudentDataBase</b> behind the scenes:</summary>
 
 
-````
+````Java
 package com.learnJava.data;
 
 import java.util.Arrays;
@@ -179,7 +184,7 @@ public class StudentDataBase {
 
 - **Example** of use case, where we will have `null` value:
 
-````
+````Java
     public static String getStudentName(){
 
 //        Student student = StudentDataBase.studentSupplier.get();
@@ -194,7 +199,7 @@ public class StudentDataBase {
 
 - Illustration and code below where there is `null` value present.
 
-````
+````Java
     public static Optional<String> getStudentNameOptional(){
 
         Optional<Student> studentOptional = Optional.ofNullable(StudentDataBase.studentSupplier.get());
@@ -208,13 +213,14 @@ public class StudentDataBase {
     }
 ````
 
-<div align="center">
+<div 
+align="center">
     <img src="OptionalUserCaseIllustrationWhenThereIsNullValue.gif" width="600"/>
 </div>
 
 - We will be getting `Student`, with the `Optional` code: 
 
-````
+````Java
  public static Optional<String> getStudentNameOptional(){
 
         Optional<Student> studentOptional = Optional.ofNullable(StudentDataBase.studentSupplier.get());
@@ -231,7 +237,7 @@ public class StudentDataBase {
 - We will be wrapping the **Object** inside:
     - `Optional<Student> studentOptional = Optional.ofNullable(StudentDataBase.studentSupplier.get());`.
 
-````
+````Java
         if(studentOptional.isPresent()){
 //            return studentOptional.get(); //Student
             return studentOptional.map(Student::getName); //Optional<String>
@@ -253,7 +259,7 @@ public class StudentDataBase {
 
 - This returns the `null`, but anything can be `null`.
 
-````
+````Java
 public static String getStudentName(){
 
 //        Student student = StudentDataBase.studentSupplier.get();
@@ -270,7 +276,7 @@ public static String getStudentName(){
 
 - This returns the <b>Optional</b> rather than the `null`.
 
-````
+````Java
     public static Optional<String> getStudentNameOptional(){
 //        Optional<Student> studentOptional = Optional.ofNullable(StudentDataBase.studentSupplier.get());
         Optional<Student> studentOptional = Optional.ofNullable(null); // Optional.empty()
@@ -283,25 +289,19 @@ public static String getStudentName(){
 ````
 </details>
 
+# Lab: Optional — `empty()`, `ofNullable()`, `of()`. ✅
 
+# Lab: `orElse()`, `orElseGet()`, `orElseThrow()`. ✅
 
+# Lab: `ifPresent()`, `isPresent()`. ✅
 
-
-# Lab: Optional — `empty()`, `ofNullable()`, `of()`.
-
-# Lab: `orElse()`, `orElseGet()`, `orElseThrow()`.
-
-# Lab: `ifPresent()`, `isPresent()`.
-
-# Lab: `map()`, `flatMap()`, `filter()` — Part 1.
-
-
+# Lab: `map()`, `flatMap()`, `filter()` — Part 1. ✅
 
 
 <details>
 <summary id="Code example" open="false"> Code afer this chapter:</summary>
 
-````
+````Java
 package com.learnJava.optional;
 
 import com.learnJava.data.Student;
@@ -347,7 +347,5 @@ public class OptionalMapFlatMapExample {
 ````
 </details>
 
-
-
-# Lab: `map()`, `flatMap()`, `filter()` — Part 2.
+# Lab: `map()`, `flatMap()`, `filter()` — Part 2. ✅
 

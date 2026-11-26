@@ -1,13 +1,18 @@
-# Section 06: Introduction to Lambda.  
+# Section 06: Introduction to Lambda. ✅
 
 Introduction to Lambda.  
 
 # What I Learned.
 
-# What is Lambda?
+# What is Lambda? ✅
 
-<div align="center">
-    <img src="whatIsTheLambdaExpression.PNG"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="whatIsTheLambdaExpression.PNG"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 1. **Lambda** can be called, **function without a name**. 
@@ -19,38 +24,58 @@ Introduction to Lambda.
 3. Lambdas are not **tied** to any **class**. Like example Class methods.
 4. In fact in can be passed as a **variable**.
 
-<div align="center">
-    <img src="syntaxOfTheLambdaExpression.PNG"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="syntaxOfTheLambdaExpression.PNG"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 - **Three** different parts in **Lambda Expression**
 
-<div align="center">
-    <img src="usagesOfTheLambda.PNG"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="usagesOfTheLambda.PNG"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 1. Lambdas are used to implement **Functional Interfaces**.
     - Other names are called also, **SAM**. (**S**ingle **A**bstract **M**ethod).
 2. **Functional Interfaces** are annotated with the `@FunctionalInterface`.
 
-# Lab : Implement Runnable using Lambda.
+# Lab : Implement Runnable using Lambda. ✅
 
 - The first version of the **Lambda** will be using the old approach, **Anonymous Class**.
 
-<div align="center">
-    <img src="letsCodeOurFirstLegacyLamda.PNG"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="letsCodeOurFirstLegacyLamda.PNG"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 - Link to the example, which we will be making. [Link](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/lambda/RunnableLambdaExample.javahttps://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/lambda/RunnableLambdaExample.java).
 
-<div align="center">
-    <img src="anynomousClassExample.jpg"  alt="Java Advanced Course." width="500"/>
+<div
+align="center">
+    <img 
+    src="anynomousClassExample.jpg"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 - We are exploring the `interface Runnable`. The definition is below:
     - IntelliJ, has double `shift` to search for the type.
 
-````
+````Java
 /*
  * Copyright (c) 1994, 2022, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -101,7 +126,7 @@ public interface Runnable {
 
 - We can see that usage of the **Anonymous Class**.
 
-````
+````Java
  new Runnable() {
             @Override
             public void run() {
@@ -111,7 +136,7 @@ public interface Runnable {
 
 - We are assigning it to the variable `Runnable runnable` as following:
 
-````
+````Java
 /**
          * prior Java 8
          */
@@ -128,13 +153,18 @@ public interface Runnable {
 - We will pass the **Runnable** to the **Thread**.
     - `new Thread(runnable).start();` and start this.
 
-<div align="center">
-    <img src="lambdaExpressionExample.jpg"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="lambdaExpressionExample.jpg"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 -  We are assigning it to the variable using **Lambda expression**.
 
-````
+````Java
         Runnable runnableUsingLambda = () -> {
             System.out.println("Some Runnable using lambda expression!");
         };
@@ -148,30 +178,45 @@ public interface Runnable {
 - We can also, give it straight to the **Thread** as with **Lambda expression**.
     - Example **not** using as variable `new Thread(()-> System.out.println("Inside Runnable 4")).start();`.
 
-<div align="center">
-    <img src="lambdaBestPractives.PNG"  alt="Java Advanced Course." width="600"/>
+<div 
+align="center">
+    <img 
+    src="lambdaBestPractives.PNG"  
+    alt="Java Advanced Course." 
+    width="600"
+    />
 </div>
 
 1. If there is only **one** line.
 2. If there are multiple lines inside **lambda expression**. You can use `{}`.
 
 > [!CAUTION]
-> Notice the difference between the styles, when assigning to the **functional interface**!
+> ⚠️ Notice the difference between the styles, when assigning to the **functional interface**! ⚠️
 
-<div align="center">
-    <img src="lambdaVsLegacy.PNG"  alt="Java Advanced Course." width="600"/>
+<div 
+align="center">
+    <img 
+    src="lambdaVsLegacy.PNG"  
+    alt="Java Advanced Course." 
+    width="600"
+    />
 </div>
 
-# Lab : Implement Comparator using Lambda.
+# Lab : Implement Comparator using Lambda. ✅
 
-<div align="center">
-    <img src="comparitorUsingTheLambdaExpression.jpg"  alt="Java Advanced Course." width="600"/>
+<div 
+align="center">
+    <img 
+    src="comparitorUsingTheLambdaExpression.jpg"  
+    alt="Java Advanced Course." 
+    width="600"
+    />
 </div>
 
 - We are exploring the ` interface Comparator<T>`. The definition is below:
     - IntelliJ, has double `shift` to search for the type.
 
-````
+````Java
 /*
  * Copyright (c) 1997, 2021, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -715,11 +760,16 @@ public interface Comparator<T> {
 - Purpose of this is to compare **two** of something.
     - `int compare(T o1, T o2);`
     
-<div align="center">
-    <img src="anynomousClassComparatorExample.jpg"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="anynomousClassComparatorExample.jpg"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
-````
+````Java
         Comparator<Integer> comparator  = new Comparator<Integer>() {
             @Override
             public int compare(Integer o1, Integer o2) {
@@ -741,13 +791,18 @@ public interface Comparator<T> {
             - `-1` → if `o1 < o2`.
 
 
-<div align="center">
-    <img src="lambdaexpressionComparatorExample.jpg"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="lambdaexpressionComparatorExample.jpg"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
 - We are using **Lambda Expression** for the Comparator.
 
-````
+````Java
 Comparator<Integer> comparatorLambda = (Integer  a,Integer b) -> a.compareTo(b);
 System.out.println(comparatorLambda.compare(1,2));
 ````

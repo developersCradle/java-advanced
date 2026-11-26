@@ -1,19 +1,29 @@
-# Section 07: Lists ArrayList LinkedList Vector and Stack and Cursors. 
+# Section 07: Lists ArrayList LinkedList Vector and Stack and Cursors. ✅ 
 
 Lists ArrayList LinkedList Vector and Stack and Cursors.
 
 # What I Learned.
 
-# List.
+# List. ✅
 
-<div align="center">
-    <img src="List_Interface.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="List_Interface.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be looking at the **List** data structure!
 
-<div align="center">
-    <img src="List_Interface_Hierarchy.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="List_Interface_Hierarchy.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. The `List` is child interface of the `Collection` interface.
@@ -1230,24 +1240,39 @@ public interface List<E> extends SequencedCollection<E> {
 ```
 </details>
 
-<div align="center">
-    <img src="List_Ordered_Collection.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="List_Ordered_Collection.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. List is **ordered collection**!
 2. List allows as to access **specific element**! 
 3. `List` is not **allowed** be **instantiated**, with `new`!
 
-# ArrayList.
+# ArrayList. ✅
 
-<div align="center">
-    <img src="ArrayList_Implementation.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="ArrayList_Implementation.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. First implementation class `ArrayList` of `List`!
 
-<div align="center">
-    <img src="ArrayList_Characteristics.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="ArrayList_Characteristics.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **ArrayList** is resizable!
@@ -1263,8 +1288,13 @@ public interface List<E> extends SequencedCollection<E> {
         list.add(true);     // Boolean
         ````
 
-<div align="center">
-    <img src="ArrayList_Grow_Formula.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="ArrayList_Grow_Formula.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. When the **10th** element is inserted, `ArrayList` needs to be resized!
@@ -3193,46 +3223,76 @@ public class ArrayListDemo
 ```
 </details>
 
-# Important concepts of ArrayList.
+# Important concepts of ArrayList. ✅
 
-<div align="center">
-    <img src="Array_List_Important_Concepts.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Array_List_Important_Concepts.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Important concepts to **Array List**!
 
-<div align="center">
-    <img src="Important_Concepts.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Important_Concepts.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Collection has `Seriazable` interface.
     - This is a marker interface in Java that indicates an object can be converted into a byte stream (for saving to a file, sending over a network, etc.).
 2. Collection has `Clonable` interface for **making copies** of **one object**!
 
-<div align="center">
-    <img src="Random_Access.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Random_Access.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. `ArrayList` implements **Random Access** interface `RandomAccess`.
 2. This allows same speed for **access**!
     - Directly access any element by its index in constant time `O(1)`.
 
-<div align="center">
-    <img src="Array_List_Inserting_Into_Middle.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Array_List_Inserting_Into_Middle.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Inserting/Delete into middle of `ArrayList` takes time. This needs to **re-indexed** and the array needs to grow!
 
-# LinkedList.
+# LinkedList. ✅
 
-<div align="center">
-    <img src="Linked_List_Concept.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Linked_List_Concept.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be looking how to use **Linked List**! 
 
-<div align="center">
-    <img src="Introdution_LinkedList.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Introdution_LinkedList.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. One is called **Node**!
@@ -4873,36 +4933,61 @@ public class LinkedListDemo
 </details>
 
 
-# LinkedList vs ArrayList.
+# LinkedList vs ArrayList. ✅
 
-<div align="center">
-    <img src="Difference_Between_LinkedList_And_Array_List.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Difference_Between_LinkedList_And_Array_List.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will see what is difference between `ArrayList` and `LinkedList`.
 
-<div align="center">
-    <img src="ArrayList_Difference_LinkedList_When_Deleting.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="ArrayList_Difference_LinkedList_When_Deleting.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **ArrayList** not recommended for operations in middle! 
 
-<div align="center">
-    <img src="ArrayList_Difference_LinkedList_When_Retrieving.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="ArrayList_Difference_LinkedList_When_Retrieving.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **ArrayList** best when retrieving operation! 
 
-# Vector.
+# Vector. ✅
 
-<div align="center">
-    <img src="Vector.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Vector.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. How the **Vector** class behaves! 
 
-<div align="center">
-    <img src="Introduction_Vector.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Introduction_Vector.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Vector** has **Growable Array** inside.
@@ -4917,8 +5002,13 @@ public class LinkedListDemo
         - `Cloneable`.
         - `RandomAccess`.
 
-<div align="center">
-    <img src="Difference_Between_ArrayList_And_Vector.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Difference_Between_ArrayList_And_Vector.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Points below:
@@ -6512,16 +6602,26 @@ public class VectorDemo
 ```
 </details>
 
-# Stack.
+# Stack. ✅
 
-<div align="center">
-    <img src="Stack.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Stack.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. This time we will be checking **Stack** class is child class of **Vector** class!
 
-<div align="center">
-    <img src="Stack_Characteristics.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Stack_Characteristics.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Other characteristics!
@@ -6754,16 +6854,26 @@ public class StackDemo
 ```
 </details>
 
-# Cursors.
+# Cursors. ✅
 
-<div align="center">
-    <img src="Cursors.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Cursors.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be exploring **cursor**, for iterating element one by one!
 
-<div align="center">
-    <img src="Different_Cursors.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Different_Cursors.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Object** that lets you move through data one item (or row) at a time! 
@@ -6777,14 +6887,24 @@ public class StackDemo
 4. `ListIterator` for **list objects**!
 5. `Splititerator`.
 
-# Summary.
+# Summary. ✅
 
-<div align="center">
-    <img src="Summary_List.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Summary_List.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will go thought summary of lists.
 
-<div align="center">
-    <img src="Summary_Info.JPG"  alt="Java Collections from basics to Advanced Course!" width="400"/>
+<div 
+align="center">
+    <img 
+    src="Summary_Info.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="400"
+    />
 </div>

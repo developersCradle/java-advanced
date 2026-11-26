@@ -20,7 +20,8 @@ align="center">
 align="center">
     <img 
     src="Green_Project_Vision.PNG"  
-    alt="Java JVM course!" width="500"
+    alt="Java JVM course!"
+    width="500"
     />
 </div>
 
@@ -33,7 +34,9 @@ align="center">
 <div 
 align="center">
     <img 
-    src="Goals_For_The_Green_Project_At_The_Time.PNG"  alt="Java JVM course!" width="500"
+    src="Goals_For_The_Green_Project_At_The_Time.PNG"
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 
@@ -48,8 +51,10 @@ align="center">
 
 <div 
 align="center">
-    <img src="Platform_Dependency.PNG"  
-    alt="Java JVM course!" width="500"
+    <img 
+    src="Platform_Dependency.PNG"  
+    alt="Java JVM course!"
+    width="500"
     />
 </div>
 
@@ -58,7 +63,9 @@ align="center">
 <div 
 align="center">
     <img 
-    src="ByteCode_Interpresentation.PNG"  alt="Java JVM course!" width="500"
+    src="ByteCode_Interpresentation.PNG"
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 
@@ -67,7 +74,9 @@ align="center">
 <div 
 align="center">
     <img 
-    src="Platform_Dependency_Diagram.PNG"  alt="Java JVM course!" width="500"
+    src="Platform_Dependency_Diagram.PNG"  
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 
@@ -76,15 +85,16 @@ align="center">
 <div 
 align="center">
     <img 
-    src="What_About_The_Speed.PNG"  alt="Java JVM course!" width="500"
+    src="What_About_The_Speed.PNG"  
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 
-1. The speed comes from the bytecode that is optimized! 
+1. The speed comes from the **bytecode** that is **optimized**! 
 2. **JIT** is also providing the speed for the combination!
 
-# Java Virtual Machine ~ A High-level Overview.
-
+# Java Virtual Machine ~ A High-level Overview. ✅
 
 <div 
 align="center">
@@ -156,7 +166,8 @@ align="center">
 align="center">
     <img 
     src="Runtime_Instance.PNG"  
-    alt="Java JVM course!" width="500"
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 
@@ -167,7 +178,8 @@ align="center">
 align="center">
     <img 
     src="Performance_Of_JVM.PNG"  
-    alt="Java JVM course!" width="500"
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 
@@ -181,7 +193,8 @@ align="center">
 align="center">
     <img 
     src="JIT_Compilation_Example.PNG"  
-    alt="Java JVM course!" width="500"
+    alt="Java JVM course!" 
+    width="500"
     />
 </div>
 

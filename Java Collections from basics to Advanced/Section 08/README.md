@@ -1,19 +1,29 @@
-# Section 08: Set Its implementation class and more. 
+# Section 08: Set Its implementation class and more. ✅
 
 Set Its implementation class and more.
 
 # What I Learned.
 
-# Introduction.
+# Introduction. ✅
 
-<div align="center">
-    <img src="Set_Collection.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Set_Collection.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will go thought **Set** interface, its sub interface of **Collection** interface.
 
-<div align="center">
-    <img src="Set_Hierarchy.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Set_Hierarchy.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Set** is where **duplicates are not** allowed and **order is not** preserved!
@@ -25,8 +35,13 @@ Set Its implementation class and more.
     - `Navigable Set`.
 4. `Navigable Set` implementation class **TreeSet**!
 
-<div align="center">
-    <img src="Set_Characteristic.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Set_Characteristic.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Set Characteristics:
@@ -34,32 +49,47 @@ Set Its implementation class and more.
     - Insertion **Order** is **not preserved**.
     - Accepts heterogeneous objects.
 
-# HashSet.
+# HashSet. ✅
 
 > [!NOTE]  
-> **HashSet**:
+> 📝 **HashSet**: 📝
 >   - Duplicates are **not allowed!**
 >   - Insertion order **is not** preserved!
 >   - Can add different type of elements.
 >   - We can add `null` **value**.
 >   - Searching **hash** (lookup) is `O(1)` on average!
 
-<div align="center">
-    <img src="HashSet_In_Set.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashSet_In_Set.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be going the **HashSet** implementation!
 
-<div align="center">
-    <img src="HashSet_Hierarchy.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashSet_Hierarchy.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **HashSet** is first implementation of the **Set**!
     - Searching in **HashSet** is much more efficient!
         - Uses a **hash** function!
 
-<div align="center">
-    <img src="HashSet_Characteristics.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashSet_Characteristics.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **HashSet** characteristics:
@@ -70,8 +100,13 @@ Set Its implementation class and more.
     - Implements Serializable and Cloneable interface.
 2. **HashSet** uses a **HashTable** internally!
 
-<div align="center">
-    <img src="HashTable_Logic.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="HashTable_Logic.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. Once the **Object** is passed to the **HashTable** the **HashCode** gets generated!
@@ -490,7 +525,7 @@ public class HashSet<E>
 </details>
 
 > [!NOTE]  
-> `Index` = `hash value` % `table size`!
+> 📝 `Index` = `hash value` % `table size`! 📝
 
 - Different ways to initialize the `HashSet()`:
     - Default size is `16`.
@@ -504,9 +539,9 @@ public class HashSet<E>
 - Different ways to initialize the `HashSet()`, with **load factor**:
 
 > [!NOTE]  
-> `Load factor` = how full the hash table is allowed to get before it grows!
+> 📝 `Load factor` = how full the hash table is allowed to get before it grows!
 > Default value is `0.75` and it will resize by **doubling capacity**!
-> The left over `HashSet` is for **GC** to collect!
+> The left over `HashSet` is for **GC** to collect! 📝
 
 ````Java
         // Load factor, at what is the factor when it would change!
@@ -549,24 +584,34 @@ public class HashSetDemo
 ```
 </details>
 
-# LinkedHashSet.
+# LinkedHashSet. ✅
 
 > [!NOTE]  
-> **LinkedHashSet**:
+> 📝 **LinkedHashSet**: 📝 
 >   - Duplicates are **not allowed!**
 >   - Insertion order **is** preserved!
 >   - Can add different type of elements.
 >   - We can add `null` **value**.
 >   - Searching **hash** (lookup) is `O(1)` on average!
 
-<div align="center">
-    <img src="LinkedHashSet_Collection.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="LinkedHashSet_Collection.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be looking **LinkedHashSet**.
 
-<div align="center">
-    <img src="LinkedHashSet_Hierarchy.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="LinkedHashSet_Hierarchy.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Linked HashSet** is **child** class of the **HashSet**! 
@@ -914,23 +959,33 @@ public class LinkedHashSet<E>
 ```
 </details>
 
-# SortedSet.
+# SortedSet. ✅
 
 > [!NOTE]  
-> **SortedSet**:
+> 📝 **SortedSet**: 📝
 >   - **Always maintained** in a **sorted order** based on a defined comparison rule (natural ordering or Comparator).
 >   - No duplicates.
 >   - Comparison-based structure.
 >   - No null (in most cases).
 
-<div align="center">
-    <img src="SortedSet_In_Collection.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="SortedSet_In_Collection.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be looking **SortedSet**.
 
-<div align="center">
-    <img src="SortedSet_Hierarchy.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="SortedSet_Hierarchy.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 
@@ -1332,30 +1387,29 @@ public interface SortedSet<E> extends Set<E>, SequencedSet<E> {
 ```
 </details>
 
-# NavigableSet.
-
+# NavigableSet. ✅
 
 - todo fix these ones
 
-> [!NOTE]  
-> **LinkedHashSet**:
+> [!NOTE] 
+> 📝 **LinkedHashSet**: 📝
 >   - Duplicates are **not allowed!**
 >   - Insertion order **is** preserved!
 >   - Can add different type of elements.
 >   - We can add `null` **value**.
 >   - Searching **hash** (lookup) is `O(1)` on average!
 
-# TreeSet.
+# TreeSet. ✅
 
 - todo fix these ones
 > [!NOTE]  
-> **LinkedHashSet**:
+> 📝 **LinkedHashSet**: 📝
 >   - Duplicates are **not allowed!**
 >   - Insertion order **is** preserved!
 >   - Can add different type of elements.
 >   - We can add `null` **value**.
 >   - Searching **hash** (lookup) is `O(1)` on average!
 
-# Comparable(I) and Comparator(I).
+# Comparable(I) and Comparator(I). ✅
 
-# Summary.
+# Summary. ✅

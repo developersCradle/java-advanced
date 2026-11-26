@@ -1,21 +1,31 @@
-# Section 07: Lambdas and Functional Interfaces. 
+# Section 07: Lambdas and Functional Interfaces. ✅
 
 Lambdas and Functional Interfaces.
 
 # What I Learned.
 
-# Introduction to Functional Interfaces.
+# Introduction to Functional Interfaces. ✅
 
-<div align="center">
-    <img src="functionalInterfaces.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="functionalInterfaces.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 1. In the **past** these were introduced in **Java 1.0**, and it was called **Single Abstract Methods**!
 
 2. These were introduced from the **Java 8** and its recommendation to use the annotation `@FunctinalInterface`.
 
-<div align="center">
-    <img src="mainFunctionalInterfaces.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="mainFunctionalInterfaces.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 - These are **four** main **Functional Interfaces**.
@@ -24,24 +34,37 @@ Lambdas and Functional Interfaces.
     - **Function**.
     - **Supplier**.
 
-<div align="center">
-    <img src="newFunctionalInterfacesInTheJava8.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="newFunctionalInterfacesInTheJava8.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
-<div align="center">
-    <img src="newFunctionalInterfacesInTheJava8InterfaceExtensions.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="newFunctionalInterfacesInTheJava8InterfaceExtensions.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 1. **Consumer** has the interface **BiConsumer**.
-
 2. **Predicate** has the **BiPredicate**.
-
 3. **Function** has the **BiFunction**, **UnaryOperator** and **BinaryOperator**.
 
-# Lab:Consumer Functional Interface - Part 1.
+# Lab:Consumer Functional Interface - Part 01. ✅
 
-<div align="center">
-    <img src="consumerMethods.jpg"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="consumerMethods.jpg"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 - **Consumer** consumes something, but does **not** return **result**.
@@ -51,7 +74,7 @@ Lambdas and Functional Interfaces.
 
 - The `Consumer` interface from **Java**.
 
-````
+````Java
 /*
  * Copyright (c) 2010, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -121,8 +144,13 @@ public interface Consumer<T> {
 }
 ````
 
-<div align="center">
-    <img src="functionalInterfacesThatWereIntroducedInJava8.PNG"  alt="java advanced" width="400"/>
+<div 
+align="center">
+    <img 
+    src="functionalInterfacesThatWereIntroducedInJava8.PNG"  
+    alt="java advanced" 
+    width="400"
+    />
 </div>
 
 1. All these are introduced in **Java 8**, as **Functional Interfaces**.
@@ -133,7 +161,7 @@ public interface Consumer<T> {
     - Assigns **Lambda Expression**.
     - Execute it by `.accept("Some text")`.
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import java.util.function.Consumer;
@@ -149,131 +177,127 @@ public class ConsumerExample {
 }
 ````
 
-# Lab:Consumer Functional Interface - Part 2.
+# Lab:Consumer Functional Interface - Part 02. ✅
 
 - Example code is from. [Consumer Functional Interface](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/ConsumerExample.java).
 
-- We will have the following classes `student` and `studentDatabase`.
+- We will have the following classes `student` and `studentDatabase`:
+    ````Java
+    package com.learnJava.data;
 
-````
-package com.learnJava.data;
+    import java.util.ArrayList;
+    import java.util.List;
 
-import java.util.ArrayList;
-import java.util.List;
-
-public class Student {
-    private String name;
-    private int gradeLevel;
-    private double gpa;
-    private String gender;
+    public class Student {
+        private String name;
+        private int gradeLevel;
+        private double gpa;
+        private String gender;
 
 
-    public Student(String name, int gradeLevel, double gpa, String gender, List<String> activities) {
-        this.name = name;
-        this.gradeLevel = gradeLevel;
-        this.gpa = gpa;
-        this.gender = gender;
-        this.activities = activities;
+        public Student(String name, int gradeLevel, double gpa, String gender, List<String> activities) {
+            this.name = name;
+            this.gradeLevel = gradeLevel;
+            this.gpa = gpa;
+            this.gender = gender;
+            this.activities = activities;
+        }
+
+        public String getGender() {
+            return gender;
+        }
+
+        public void setGender(String gender) {
+            this.gender = gender;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public void setName(String name) {
+            this.name = name;
+        }
+
+        public int getGradeLevel() {
+            return gradeLevel;
+        }
+
+        public void setGradeLevel(int gradeLevel) {
+            this.gradeLevel = gradeLevel;
+        }
+
+        public double getGpa() {
+            return gpa;
+        }
+
+        public void setGpa(double gpa) {
+            this.gpa = gpa;
+        }
+
+        List<String> activities = new ArrayList<>();
+
+        public List<String> getActivities() {
+            return activities;
+        }
+
+        public void setActivities(List<String> activities) {
+            this.activities = activities;
+        }
+
+        @Override
+        public String toString() {
+            return "Student{" +
+                    "name='" + name + '\'' +
+                    ", gradeLevel=" + gradeLevel +
+                    ", gpa=" + gpa +
+                    ", gender='" + gender + '\'' +
+                    ", activities=" + activities +
+                    '}';
+        }
     }
+    ````
 
-    public String getGender() {
-        return gender;
-    }
+- And the `StudentDataBase.java`:
+    ````Java
+    package com.learnJava.data;
 
-    public void setGender(String gender) {
-        this.gender = gender;
-    }
+    import java.util.Arrays;
+    import java.util.List;
 
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public int getGradeLevel() {
-        return gradeLevel;
-    }
-
-    public void setGradeLevel(int gradeLevel) {
-        this.gradeLevel = gradeLevel;
-    }
-
-    public double getGpa() {
-        return gpa;
-    }
-
-    public void setGpa(double gpa) {
-        this.gpa = gpa;
-    }
-
-    List<String> activities = new ArrayList<>();
-
-    public List<String> getActivities() {
-        return activities;
-    }
-
-    public void setActivities(List<String> activities) {
-        this.activities = activities;
-    }
-
-    @Override
-    public String toString() {
-        return "Student{" +
-                "name='" + name + '\'' +
-                ", gradeLevel=" + gradeLevel +
-                ", gpa=" + gpa +
-                ", gender='" + gender + '\'' +
-                ", activities=" + activities +
-                '}';
-    }
-
-
-}
-````
-
-- And the `studentDataase`.
-
-````
-package com.learnJava.data;
-
-import java.util.Arrays;
-import java.util.List;
-
-public class StudentDataBase {
-
-    /**
-     * Total of 6 students in the database.
-     * @return
-     */
-    public static List<Student> getAllStudents(){
+    public class StudentDataBase {
 
         /**
-         * 2nd grade students
+         * Total of 6 students in the database.
+         * @return
          */
-        Student student1 = new Student("Adam",2,3.6, "male",Arrays.asList("swimming", "basketball","volleyball"));
-        Student student2 = new Student("Jenny",2,3.8,"female", Arrays.asList("swimming", "gymnastics","soccer"));
-        /**
-         * 3rd grade students
-         */
-        Student student3 = new Student("Emily",3,4.0,"female", Arrays.asList("swimming", "gymnastics","aerobics"));
-        Student student4 = new Student("Dave",3,3.9,"male", Arrays.asList("swimming", "gymnastics","soccer"));
-        /**
-         * 4th grade students
-         */
-        Student student5 = new Student("Sophia",4,3.5,"female", Arrays.asList("swimming", "dancing","football"));
-        Student student6 = new Student("James",4,3.9,"male", Arrays.asList("swimming", "basketball","baseball","football"));
+        public static List<Student> getAllStudents(){
 
-        List<Student> students = Arrays.asList(student1,student2,student3,student4,student5,student6);
-        return students;
+            /**
+             * 2nd grade students
+             */
+            Student student1 = new Student("Adam",2,3.6, "male",Arrays.asList("swimming", "basketball","volleyball"));
+            Student student2 = new Student("Jenny",2,3.8,"female", Arrays.asList("swimming", "gymnastics","soccer"));
+            /**
+             * 3rd grade students
+             */
+            Student student3 = new Student("Emily",3,4.0,"female", Arrays.asList("swimming", "gymnastics","aerobics"));
+            Student student4 = new Student("Dave",3,3.9,"male", Arrays.asList("swimming", "gymnastics","soccer"));
+            /**
+             * 4th grade students
+             */
+            Student student5 = new Student("Sophia",4,3.5,"female", Arrays.asList("swimming", "dancing","football"));
+            Student student6 = new Student("James",4,3.9,"male", Arrays.asList("swimming", "basketball","baseball","football"));
+
+            List<Student> students = Arrays.asList(student1,student2,student3,student4,student5,student6);
+            return students;
+        }
     }
-}
-````
+    ````
 
 - We can see the `.forEach` method using he `Consumer` **Functional Interface**.
 
-````
+````Java
     default void forEach(Consumer<? super T> action) {
         Objects.requireNonNull(action);
         for (T t : this) {
@@ -286,7 +310,7 @@ public class StudentDataBase {
 
 - We are illustrating the `.forEach()` action:
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import com.learnJava.data.Student;
@@ -316,7 +340,7 @@ public class ConsumerExample {
 
 - We can use two **Consumers** in a chain.
 
-````
+````Java
 public static void printNamesActivities()
     {
         Consumer<Student> c3 = (student) -> System.out.println(student.getName());
@@ -332,7 +356,7 @@ public static void printNamesActivities()
 
 - We could do this as below, but this would need to loop **two** times.
 
-````
+````Java
     public static void printNamesActivities()
     {
         Consumer<Student> c3 = (student) -> System.out.println(student.getName());
@@ -351,7 +375,7 @@ public static void printNamesActivities()
     - `static Consumer<Student> c4 = (student) -> System.out.println(student.getActivities());`
 
 
-````
+````Java
 public static void printNamesActivitiesWithTheCondition()
     {
 
@@ -366,21 +390,29 @@ public static void printNamesActivitiesWithTheCondition()
     }
 ````
 
-<div align="center">
-    <img src="consumerChaining.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="consumerChaining.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 - You can see, the following order `c3` and then `c4`. This **WONT** be **returned/executed** until the `1.` `.accept(student)` is executed for given **student**!
 
-
 > [!TIP]
-> We can chain **n** number of times the using the `.andThen()` as example: <br> `c3.andThen(c4).andThen(c1).accept(student);`.
+> 💡 We can chain **n** number of times the using the `.andThen()` as example: <br> `c3.andThen(c4).andThen(c1).accept(student);`. 💡
 
+# Lab:BiConsumer Functional Interface. ✅
 
-# Lab:BiConsumer Functional Interface.
-
-<div align="center">
-    <img src="biConsumer.jpg"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="biConsumer.jpg"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 - **BiConsumer** is the same as **Consumer**, but for **two** input and **no output**.
@@ -392,7 +424,7 @@ public static void printNamesActivitiesWithTheCondition()
 
 - We will be exploring the **BiConsumer** from the Java **SDK** as following:
 
-````
+````Java
 /*
  * Copyright (c) 2012, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -475,7 +507,7 @@ public interface BiConsumer<T, U> {
 
 - Example of the `biConsumer` simple case. 
 
-````
+````Java
         BiConsumer<String, String> biConsumer = (a,b) -> {
             System.out.println(" a : "  +  a + " b : " + b );
         };
@@ -484,7 +516,7 @@ public interface BiConsumer<T, U> {
 
 - Example using multiple `biConsumers` after each other.
 
-````
+````Java
         BiConsumer<Integer, Integer> multiply = (a,b) -> {
             System.out.println("Multiplication : " + (a * b));
         };
@@ -504,7 +536,7 @@ public interface BiConsumer<T, U> {
 
 - The **BiConsumer** usage with the `student` example. 
 
-````
+````Java
     public static void nameAndActivities(){
 
         BiConsumer<String, List<String>> studentBiConsumer = (name, activities) -> System.out.println(name + " : " + activities);
@@ -517,17 +549,22 @@ public interface BiConsumer<T, U> {
     }
 ````
 
-# Lab:Predicate - Functional Interface - Part 1.
+# Lab:Predicate - Functional Interface - Part 01. ✅
 
-<div align="center">
-    <img src="predicateMethods.jpg"  alt="java advanced" width="600"/>
+<div 
+align="center">
+    <img 
+    src="predicateMethods.jpg"  
+    alt="java advanced" 
+    width="600"
+    />
 </div>
 
 - **Predicate** are used to **test** something. These will return **boolean** as result. 
 
 - We will be exploring the **Predicate** from the Java **SDK** as following:
 
-````
+````Java
 /*
  * Copyright (c) 2010, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -673,7 +710,7 @@ public interface Predicate<T> {
 - We can see different, **methods** from the **Predicate** class.
     - The main one is the `boolean test(T t);`, to test the given input.
 
-``` 
+```Java
     default Predicate<T> and(Predicate<? super T> other) {
         Objects.requireNonNull(other);
         return (t) -> test(t) && other.test(t);
@@ -688,7 +725,7 @@ public interface Predicate<T> {
             - We will chain them.
                 - `Predicate<Integer> positiveAndEven = isPositive.and(isEven);`.
 
-```
+```Java
     default Predicate<T> negate() {
         return (t) -> !test(t);
     }
@@ -696,7 +733,7 @@ public interface Predicate<T> {
 
 - We will use the `default Predicate<T> negate()` to **negate** the flip the **result of a predicate**.
 
-````
+````Java
     default Predicate<T> or(Predicate<? super T> other) {
         Objects.requireNonNull(other);
         return (t) -> test(t) || other.test(t);
@@ -705,8 +742,7 @@ public interface Predicate<T> {
 
 - Todo this.
 
-````
-
+````Java
     static <T> Predicate<T> isEqual(Object targetRef) {
         return (null == targetRef)
                 ? Objects::isNull
@@ -716,7 +752,7 @@ public interface Predicate<T> {
 
 - Todo this.
 
-````
+````Java
     static <T> Predicate<T> not(Predicate<? super T> target) {
         Objects.requireNonNull(target);
         return (Predicate<T>)target.negate();
@@ -727,7 +763,7 @@ public interface Predicate<T> {
 
 - The **Predicate** tests the **even number**.
 
-````
+````Java
 static Predicate<Integer> p = (i) -> {return  i%2 ==0;};
 
 System.out.println("Result is p : " + p.test(2));
@@ -735,7 +771,7 @@ System.out.println("Result is p : " + p.test(2));
 
 - This will be returning **boolean**, in this case **true**. Also, we can use this, without the `{}` as following:
 
-````
+````Java
 static Predicate<Integer> p1 = (i) -> i%2 ==0;
 
 System.out.println("Result is p1 : " + p1.test(3));
@@ -743,7 +779,7 @@ System.out.println("Result is p1 : " + p1.test(3));
 
 - We will explore `.and` methods of the **Predicate**. This is called **predicate chaining**.
 
-````
+````Java
 static Predicate<Integer> p1 = (i) -> i%2 ==0;
 static Predicate<Integer> p2 = (i) -> i%5 ==0;
 
@@ -759,7 +795,7 @@ public static void predicateAnd(){
 - We will explore `.or` methods of the **Predicate**. This is called **predicate chaining**.
     - This **Predicate** chain return **true**, either if `p1` or `p2` return **true**.
 
-````
+````Java
     public static void predicateOr(){
 
         static Predicate<Integer> p1 = (i) -> i%2 ==0;
@@ -773,7 +809,7 @@ public static void predicateAnd(){
 - We will explore `.negate` method of the **Predicate**. This is called **predicate chaining**.
     - This `.negate` will change the output of the result.
 
-````
+````Java
     public static void predicateNegate(){
         static Predicate<Integer> p1 = (i) -> i%2 ==0;
         static Predicate<Integer> p2 = (i) -> i%5 ==0;
@@ -782,13 +818,13 @@ public static void predicateAnd(){
     }
 ````
 
-# Lab:Predicate - Functional Interface - Part 2.
+# Lab:Predicate - Functional Interface - Part 02. ✅
 
 - Example code is from. [Predicate Functional Interface](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateStudentExample.java).
 
 - The **Predicate** usage with the `student` example. We will **filter** based one the criteria. 
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 
@@ -834,8 +870,13 @@ public class PredicateStudentExample {
 }
 ````
 
-<div align="center">
-    <img src="predicateFilteringExample.jpg"  alt="java advanced" width="1500px"/>
+<div 
+align="center">
+    <img 
+    src="predicateFilteringExample.jpg"  
+    alt="java advanced" 
+    width="1500px"
+    />
 </div>
 
 1. There is filter **Predicate** `p1` for filtering based one the **GPA**.
@@ -844,7 +885,7 @@ public class PredicateStudentExample {
 - We can now **easily** chain these conditions.
     - Example `p1.or(p2).negate().test(student)`, as following:
 
-````
+````Java
     public static void filterStudents()
     {
         System.out.println("filterStudents");
@@ -860,18 +901,22 @@ public class PredicateStudentExample {
     }
 ````
 
-# Lab:Combining Predicate + Consumer.
+# Lab:Combining Predicate + Consumer. ✅
 
-<div align="center">
-    <img src="CombiningPredicateConsumer.jpg"  alt="Predicate Consumer" width="500"/>
+<div
+align="center">
+    <img 
+    src="CombiningPredicateConsumer.jpg"  
+    alt="Predicate Consumer" 
+    width="500"
+    />
 </div>
 
 - We will just **combine** what we learned previously, in one example.
 
 - Example code is from. [Predicate and Consumer combo](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateAndConsumerExample.java).
 
-
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import com.learnJava.data.Student;
@@ -912,10 +957,15 @@ public class PredicateAndConsumerExample {
 }
 ````
 
-# Lab:BiPredicate.
+# Lab:BiPredicate. ✅
 
-<div align="center">
-    <img src="BiPredicate.jpg"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="BiPredicate.jpg"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 - Example code is from. [BiPredicate](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateAndConsumerExample.java).
@@ -925,7 +975,7 @@ public class PredicateAndConsumerExample {
 
 - We will be exploring the **BiPredicate** from the Java **SDK** as following:
 
-````
+````Java
 /*
  * Copyright (c) 2010, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -1040,7 +1090,7 @@ public interface BiPredicate<T, U> {
     - Initialization: `BiPredicat<e<Integer,Double> studentBiPredicate = (gradeLevel, gpa) -> gradeLevel >= 3 && gpa>=3.9;`.
     - Usage: `if (studentBiPredicate.test(student.getGradeLevel(), student.getGpa()))`. 
     
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import com.learnJava.data.Student;
@@ -1086,10 +1136,15 @@ public class PredicateAndConsumerExample {
 }
 ````
 
-# Lab : Function - Function Interface - Part 1.
+# Lab : Function - Function Interface - Part 01. ✅
 
-<div align="center">
-    <img src="functionMethods.jpg"  alt="java advanced" width="600"/>
+<div 
+align="center">
+    <img 
+    src="functionMethods.jpg"  
+    alt="java advanced" 
+    width="600"
+    />
 </div>
 
 - Example code is from. [Function Interface](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/FunctionExample.java).
@@ -1099,7 +1154,7 @@ public class PredicateAndConsumerExample {
 
 - We will be exploring the **Function** from the Java **SDK** as following:
 
- ````
+ ````Java
  /*
  * Copyright (c) 2010, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -1204,7 +1259,7 @@ public interface Function<T, R> {
 
 - Simple usage of the **Function**. This time with `.apply()`.
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import java.util.function.Function;
@@ -1221,7 +1276,7 @@ public class FunctionExamples {
 
 - Next we will explore `.andhen()`.
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 
@@ -1244,8 +1299,13 @@ public class FunctionExamples {
 
 ````
 
-<div align="center">
-    <img src="usingOfAndThen.PNG"  alt="java advanced" width="1500px"/>
+<div 
+align="center">
+    <img 
+    src="usingOfAndThen.PNG"  
+    alt="java advanced" 
+    width="1500px"
+    />
 </div>
 
 1. You can see the output of the `.andThen` function. Calling order will be:
@@ -1256,7 +1316,7 @@ public class FunctionExamples {
 - Next we will explore `.compose()`.
     - It will evaluate what is inside `.compose()` first, then proceed with the rest of the chain.
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 
@@ -1280,7 +1340,7 @@ public class FunctionExamples {
 
 - We can refer to **static** **Functions**, use these for re-usability.
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 public class FunctionExample1 {
@@ -1297,11 +1357,11 @@ public class FunctionExample1 {
 }
 ````
 
-# Lab:Function - Function Interface - Part 2.
+# Lab:Function - Function Interface - Part 02. ✅
 
 - The **Function** usage with the `student` example. 
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import com.learnJava.data.Student;
@@ -1338,7 +1398,7 @@ public class FunctionStudentExample {
 }
 ````
 
-# Lab:BiFunction Functional Interface.
+# Lab:BiFunction Functional Interface. ✅
 
 <div align="center">
     <img src="BiFunction.jpg"  alt="java advanced" width="600"/>
@@ -1348,7 +1408,7 @@ public class FunctionStudentExample {
 
 - We will be exploring the **BiFunction** from the Java **SDK** as following:
 
-````
+````Java
 /*
  * Copyright (c) 2010, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -1425,7 +1485,7 @@ public interface BiFunction<T, U, R> {
 
 - In this example, we are using this for testing based on certain **Predicate** for given **list**.
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import com.learnJava.data.Student;
@@ -1466,12 +1526,17 @@ public class BiFunctionExample {
 }
 ````
 
-# Lab:UnaryOperator and BinaryOperator Functional Interface.
+# Lab:UnaryOperator and BinaryOperator Functional Interface. ✅
 
 > In general, they are to make **emphasis** on types. For these types, the **input** and the **output** are the same type!
 
-<div align="center">
-    <img src="unaryOperator.jpg"  alt="java advanced" width="600"/>
+<div 
+align="center">
+    <img 
+    src="unaryOperator.jpg"  
+    alt="java advanced" 
+    width="600"
+    />
 </div>
 
 - Code for **UnaryOperator** [Example Unary Operator](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/UnaryOperatorExample.java).
@@ -1482,7 +1547,7 @@ public class BiFunctionExample {
 
 - We will be exploring the **UnaryOperator** from the Java **SDK** as following:
 
-````
+````Java
 /*
  * Copyright (c) 2012, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -1540,7 +1605,7 @@ public interface UnaryOperator<T> extends Function<T, T> {
 - Our simple example of the **Unary operator**.
     - This make input as **uppercase**!
 
-````
+````Java
 package com.learnJava.functionalInterfaces;
 
 import java.util.function.UnaryOperator;
@@ -1555,8 +1620,13 @@ public class UnaryOperatorExample {
 }
 ````
 
-<div align="center">
-    <img src="binaryOperator.jpg"  alt="java advanced" width="600"/>
+<div 
+align="center">
+    <img 
+    src="binaryOperator.jpg"  
+    alt="java advanced" 
+    width="600"
+    />
 </div>
 
 - Example code is from. [Example BinaryOperator Operator](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/BinaryOperatorExample.java).
@@ -1566,8 +1636,7 @@ public class UnaryOperatorExample {
 
 - We will be exploring the **BinaryOperator** from the Java **SDK** as following:
 
-
-````
+````Java
 /*
  * Copyright (c) 2010, 2013, Oracle and/or its affiliates. All rights reserved.
  * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
@@ -1646,72 +1715,71 @@ public interface BinaryOperator<T> extends BiFunction<T,T,T> {
 ````
 
 - Example usage of the **BinaryOperator**.
+    ````Java
+    package com.learnJava.functionalInterfaces;
 
-````
-package com.learnJava.functionalInterfaces;
+    import java.util.function.BinaryOperator;
 
-import java.util.function.BinaryOperator;
+    public class BinaryOperatorExample {
 
-public class BinaryOperatorExample {
+        static BinaryOperator<Integer> binaryOperator = (a,b) -> a+b;
 
-    static BinaryOperator<Integer> binaryOperator = (a,b) -> a+b;
-
-    public static void main(String[] args) {
-        System.out.println(binaryOperator.apply(1,2));
+        public static void main(String[] args) {
+            System.out.println(binaryOperator.apply(1,2));
+        }
     }
-}
-````
-
+    ````
 - Example of using `.maxBy()` of the **BinaryOperator**.
+    ````Java
+    package com.learnJava.functionalInterfaces;
 
-````
-package com.learnJava.functionalInterfaces;
+    import java.util.Comparator;
+    import java.util.function.BinaryOperator;
 
-import java.util.Comparator;
-import java.util.function.BinaryOperator;
+    public class BinaryOperatorExample {
 
-public class BinaryOperatorExample {
+        static Comparator<Integer> comparator = (a,b) -> a.compareTo(b);
 
-    static Comparator<Integer> comparator = (a,b) -> a.compareTo(b);
+        public static void main(String[] args) {
 
-    public static void main(String[] args) {
-
-        BinaryOperator<Integer> maxBy = BinaryOperator.maxBy(comparator);
-        System.out.println("Result of MaxBy is : " + maxBy.apply(4,5));
+            BinaryOperator<Integer> maxBy = BinaryOperator.maxBy(comparator);
+            System.out.println("Result of MaxBy is : " + maxBy.apply(4,5));
+        }
     }
-}
-````
+    ````
 
 - Example using `.minBy()` of the **BinaryOperator**.
+    ````Java
+    package com.learnJava.functionalInterfaces;
 
-````
-package com.learnJava.functionalInterfaces;
+    import java.util.Comparator;
+    import java.util.function.BinaryOperator;
 
-import java.util.Comparator;
-import java.util.function.BinaryOperator;
+    public class BinaryOperatorExample {
 
-public class BinaryOperatorExample {
+        static Comparator<Integer> comparator = (a,b) -> a.compareTo(b);
+        static BinaryOperator<Integer> binaryOperator = (a,b) -> a+b;
+        public static void main(String[] args) {
 
-    static Comparator<Integer> comparator = (a,b) -> a.compareTo(b);
-
-    static BinaryOperator<Integer> binaryOperator = (a,b) -> a+b;
-
-    public static void main(String[] args) {
-
-        System.out.println(binaryOperator.apply(1,2));
+            System.out.println(binaryOperator.apply(1,2));
 
 
-        BinaryOperator<Integer> minBy = BinaryOperator.minBy(comparator);
-        System.out.println("Result of MinBy is : " + minBy.apply(4,5));
+            BinaryOperator<Integer> minBy = BinaryOperator.minBy(comparator);
+            System.out.println("Result of MinBy is : " + minBy.apply(4,5));
 
+        }
     }
-}
-````
+    ````
 
-# Lab:Supplier - Functional Interface.
+# Lab:Supplier - Functional Interface. ✅
 
-<div align="center">
-    <img src="supplierMethods.jpg"  alt="java advanced" width="600"/>
+<div 
+align="center">
+    <img 
+    src="supplierMethods.jpg"  
+    alt="java advanced" 
+    width="600"
+    />
 </div
 
 - **Supplier** takes **no arguments** and **returns a result**. It supplies the value.
@@ -1719,83 +1787,80 @@ public class BinaryOperatorExample {
 - Example code is from. [Example Supplier Operator](https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/SupplierExample.java).
 
 - We will be exploring the **Supplier** from the Java **SDK** as following:
-
-````
-/*
- * Copyright (c) 2012, 2013, Oracle and/or its affiliates. All rights reserved.
- * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
- *
- * This code is free software; you can redistribute it and/or modify it
- * under the terms of the GNU General Public License version 2 only, as
- * published by the Free Software Foundation.  Oracle designates this
- * particular file as subject to the "Classpath" exception as provided
- * by Oracle in the LICENSE file that accompanied this code.
- *
- * This code is distributed in the hope that it will be useful, but WITHOUT
- * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
- * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
- * version 2 for more details (a copy is included in the LICENSE file that
- * accompanied this code).
- *
- * You should have received a copy of the GNU General Public License version
- * 2 along with this work; if not, write to the Free Software Foundation,
- * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
- *
- * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
- * or visit www.oracle.com if you need additional information or have any
- * questions.
- */
-package java.util.function;
-
-/**
- * Represents a supplier of results.
- *
- * <p>There is no requirement that a new or distinct result be returned each
- * time the supplier is invoked.
- *
- * <p>This is a <a href="package-summary.html">functional interface</a>
- * whose functional method is {@link #get()}.
- *
- * @param <T> the type of results supplied by this supplier
- *
- * @since 1.8
- */
-@FunctionalInterface
-public interface Supplier<T> {
+    ````Java
+    /*
+    * Copyright (c) 2012, 2013, Oracle and/or its affiliates. All rights reserved.
+    * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+    *
+    * This code is free software; you can redistribute it and/or modify it
+    * under the terms of the GNU General Public License version 2 only, as
+    * published by the Free Software Foundation.  Oracle designates this
+    * particular file as subject to the "Classpath" exception as provided
+    * by Oracle in the LICENSE file that accompanied this code.
+    *
+    * This code is distributed in the hope that it will be useful, but WITHOUT
+    * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+    * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+    * version 2 for more details (a copy is included in the LICENSE file that
+    * accompanied this code).
+    *
+    * You should have received a copy of the GNU General Public License version
+    * 2 along with this work; if not, write to the Free Software Foundation,
+    * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+    *
+    * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+    * or visit www.oracle.com if you need additional information or have any
+    * questions.
+    */
+    package java.util.function;
 
     /**
-     * Gets a result.
+     * Represents a supplier of results.
      *
-     * @return a result
+     * <p>There is no requirement that a new or distinct result be returned each
+     * time the supplier is invoked.
+     *
+     * <p>This is a <a href="package-summary.html">functional interface</a>
+     * whose functional method is {@link #get()}.
+     *
+     * @param <T> the type of results supplied by this supplier
+     *
+     * @since 1.8
      */
-    T get();
-}
-````
+    @FunctionalInterface
+    public interface Supplier<T> {
 
-- Examples using **Supplier**. 
-
-````
-package com.learnJava.functionalInterfaces;
-
-import com.learnJava.data.Student;
-import com.learnJava.data.StudentDataBase;
-
-import java.util.Arrays;
-import java.util.List;
-import java.util.function.Supplier;
-
-public class SupplierOperatorExample {
-
-    public static void main(String[] args)
-    {
-        Supplier<Student> studentSupplier = () -> {
-            return new Student("Adam",2,3.6, "male", Arrays.asList("swimming", "basketball","volleyball"));
-        };
-
-        Supplier<List<Student>> listSupplier = () -> StudentDataBase.getAllStudents();
-
-        System.out.println("Student is : " + studentSupplier.get());
-        System.out.println("Student are : " + listSupplier.get());
+        /**
+         * Gets a result.
+         *
+         * @return a result
+         */
+        T get();
     }
-}
-````
+    ````
+- Examples using **Supplier**. 
+    ````Java
+    package com.learnJava.functionalInterfaces;
+
+    import com.learnJava.data.Student;
+    import com.learnJava.data.StudentDataBase;
+
+    import java.util.Arrays;
+    import java.util.List;
+    import java.util.function.Supplier;
+
+    public class SupplierOperatorExample {
+
+        public static void main(String[] args)
+        {
+            Supplier<Student> studentSupplier = () -> {
+                return new Student("Adam",2,3.6, "male", Arrays.asList("swimming", "basketball","volleyball"));
+            };
+
+            Supplier<List<Student>> listSupplier = () -> StudentDataBase.getAllStudents();
+
+            System.out.println("Student is : " + studentSupplier.get());
+            System.out.println("Student are : " + listSupplier.get());
+        }
+    }
+    ````

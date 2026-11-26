@@ -1,4 +1,4 @@
-# Section 13: Streams in Depth and collections.
+# Section 13: Streams in Depth and collections. ✅
 
 Streams in Depth and collections.
 

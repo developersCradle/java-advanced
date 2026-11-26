@@ -6,14 +6,24 @@ JVM Memory, Garbage Collection, and Bytecode Instructions.
 
 # Garbage Collection: Introduction. ✅
 
-<div align="center">
-    <img src="Chapter_Garbage_Collection.PNG"  alt="Java JVM." width="500"/>
+<div 
+align="center">
+    <img 
+    src="Chapter_Garbage_Collection.PNG"  
+    alt="Java JVM." 
+    width="500"
+    />
 </div>
 
 1. Did you know **heap memory**, is holding `Objects`? These are controlled by garbage collection!
 
-<div align="center">
-    <img src="Explicit_Memory_Usage.PNG"  alt="Java JVM." width="500"/>
+<div
+align="center">
+    <img 
+    src="Explicit_Memory_Usage.PNG"
+    alt="Java JVM." 
+    width="500"
+    />
 </div>
 
 

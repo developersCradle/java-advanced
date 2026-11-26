@@ -2,8 +2,8 @@
 
 # What I Learned.
 
-# Why this course?
+# Why this course? ✅
 
-# Refactoring facilitates earning money
+# Refactoring facilitates earning money. ✅
 
-# Chain of Responsibility Pattern
+# Chain of Responsibility Pattern. ✅

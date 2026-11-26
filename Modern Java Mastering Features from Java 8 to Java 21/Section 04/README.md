@@ -1,13 +1,13 @@
-# Section 04: Source Code and Slides for the course.
+# Section 04: Source Code and Slides for the course. ✅
 
 Source Code and Slides for the course.
 
 # What I Learned.
 
-# Source Code.
+# Source Code. ✅
 
 - The slides here, these are transfer to the achieve folder.
 
-# Slides.
+# Slides. ✅
 
 - The slides here, these are transfer to the achieve folder.

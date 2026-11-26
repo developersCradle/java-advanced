@@ -1,31 +1,51 @@
-# Section 04: Collection Framework. 
+# Section 04: Collection Framework. ✅
 
 Collection Framework.
 
 # What I Learned.
 
-# Collection Framework.
+# Collection Framework. ✅
 
-<div align="center">
-    <img src="Collection_Framework.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Collection_Framework.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. We will be going thought the **Collection Framework**!
 
-<div align="center">
-    <img src="Collection_As_Defined.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Collection_As_Defined.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. **Collection** is group of **discrete** object in the single units!
 
-<div align="center">
-    <img src="Collection_Framework_Includes.JPG"  alt="Java Collections from basics to Advanced Course!" width="500"/>
+<div 
+align="center">
+    <img 
+    src="Collection_Framework_Includes.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="500"
+    />
 </div>
 
 1. It will hold **interfaces** and implementations of the **classes** and **Algorithms** to solve the programmers problems!
 
-<div align="center">
-    <img src="Collection_Hierarchy_For_Single_Collections.JPG"  alt="Java Collections from basics to Advanced Course!" width="600"/>
+<div 
+align="center">
+    <img 
+    src="Collection_Hierarchy_For_Single_Collections.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="600"
+    />
 </div>
 
 0. **Collection** came part of **Java** from the version `1.2` **JDK**.
@@ -54,11 +74,16 @@ Collection Framework.
     - While they are still part of the Java language (for backward compatibility), they were designed before the official Collections Framework (**JDK 1.2**) existed.
 
 > [!IMPORTANT]
-> Note these **6** interfaces described are representing discrete objects as **single** unit! 
+> ⚠️ Note these **6** interfaces described are representing discrete objects as **single** unit! ⚠️
 
-<div align="center">
-    <img src="Collection_Hierarchy_For_Maps.JPG"  alt="Java Collections from basics to Advanced Course!" width="600"/>
+<div 
+align="center">
+    <img 
+    src="Collection_Hierarchy_For_Maps.JPG"  
+    alt="Java Collections from basics to Advanced Course!" 
+    width="600"
+    />
 </div>
 
 > [!IMPORTANT]
-> Note these **Map** describing object in **key-value** pairs!
+> ⚠️ Note these **Map** describing object in **key-value** pairs! ⚠️

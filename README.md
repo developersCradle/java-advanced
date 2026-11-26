@@ -48,12 +48,20 @@ align="center">
 align="center">
     <img 
     src="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption.png" 
-    id="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption" 
+    id="Advanced java topics java reflection master class caption!" 
     style="height: 110px; width: 900px;"
     />
 </p>
 
-![Advanced Java Topics: Java Reflection - Master Class]( Advanced%20Java%20Topics%20Java%20Reflection%20Master%20Class%20desc.png)
+
+<p 
+align="center">
+    <img 
+    src="Advanced_Java_Topics_Java_Reflection_Master_Class_Description.png"
+    alt="Advanced java topics java reflection master class description!"
+    style="width:690px" 
+    />
+</p>
 
 All course material from *Advanced Java Topics: Java Reflection - Master Class* by **Top Developer Academy LLC** and **Michael Pogrebinsky** ©. 
 
@@ -76,9 +84,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="#" 
+    style="width:590px;height:520px;"
+    />
+    <img 
+    src="Dummy_Cert.png"
+    alt="#!" 
+    id="#?trk=public_profile_see-credential"
+    style="width:590px;height:440px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -100,15 +120,24 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 - [ ] Chapters 1 and 7 for now. Related to interfaces!
 - [ ] At end of this course ask yourself, "Did you develop the intuition when to use **Java reflection**"!
 
-
-<p align="center">
+<p 
+align="center">
     <img 
-    id="Modern_Java_Mastering_Features_From_Java_8_to_Java_21?trk=public_profile_see-credential" src="Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Caption.png"
+    src="Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Caption.png"
+    id="Modern_Java_Mastering_Features_From_Java_8_to_Java_21?trk=public_profile_see-credential" 
     style="height: 90px; width: 900px;"
     />
 </p>
 
-![Modern Java Mastering Features from Java 8 to Java 21](Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Description.PNG)
+<p 
+align="center">
+    <img 
+    src="Modern_Java_Mastering_Features_From_Java_08_To_Java_21_Description.PNG"
+    id="Modern_Java_Mastering_Features_From_Java_8_to_Java_21?trk=public_profile_see-credential" 
+    alt="Modern java mastering features from java 08 to java 21 description!"
+    style="width:690px" 
+    />
+</p>
 
 All course material from *Modern Java Mastering Features from Java 8 to Java 21* by **Pragmatic Code School** ©. 
 
@@ -131,10 +160,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
-
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="#" 
+    style="width:590px;height:520px;"
+    />
+    <img 
+    src="Dummy_Cert.png"
+    alt="#!" 
+    id="#?trk=public_profile_see-credential"
+    style="width:590px;height:440px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -246,9 +286,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="#" 
+    style="width:590px;height:520px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="#!" 
+    id="#?trk=public_profile_see-credential"
+    style="width:590px;height:440px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -303,9 +355,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
-    Insert certificate here when completed
-</div>
+<p 
+id="Logo_Combination" 
+align="center">
+    <img
+    src="#" 
+    alt="#" 
+    style="width:590px;height:520px;"
+    />
+    <img 
+    src="Dummy_Cert.png" 
+    alt="#!" 
+    id="#?trk=public_profile_see-credential"
+    style="width:590px;height:440px;"
+    />
+</p>
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
@@ -404,9 +468,6 @@ align="center">
 - [ ] If energy, go thought `Map Introduction` go thought the examples, and make notes of them!
 
 - [ ] Check the [Program to interface](https://www.baeldung.com/cs/program-to-interface)
-
-
-
 
 <p 
 align="center">
@@ -668,7 +729,7 @@ align="center">
 <!-- 
 todo finish these ones
 * **Section 02** - Lifetime of a Type.
-    -->
+-->
 
 #### The Quizzes and Labs.
 
@@ -677,7 +738,7 @@ todo finish these ones
         * [Quiz 01: Chapter Quiz](#).
 * **Section 03** - Reflection.
     * *Coding Exercise*:
-        * [Coding Exercise 01: Simulate a Basic Unit Testing Framework ~ Putting reflection into action](#)!
+        * [Coding Exercise 01: Simulate a Basic Unit Testing Framework ~ Putting reflection into action](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2003#Coding_Exercise_01_Simulate_Basic_Unit_Testing_Framework)! ✅
 * **Section 04** - JVM Memory, Garbage Collection, and Bytecode Instructions.
     * *Quiz*:
         * [Quiz 02: Chapter Quiz](#).

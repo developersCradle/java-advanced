@@ -1,5 +1,4 @@
-# Chapter 05 - Passing objects between methods.
+# Chapter 07 - 
 
-Passing objects between methods.
 
 # What I learned.

@@ -1,19 +1,29 @@
-# Chapter 02: Just In Time Compilation and the Code Cache.
+# Chapter 02: Just In Time Compilation and the Code Cache. ✅
 
 Just In Time Compilation and the Code Cache.
 
 # What I learned.
 
-# What is bytecode?
+# What is bytecode? ✅
 
-<div align="center">
-    <img src="Chapter_02_JIT_Compilation.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Chapter_02_JIT_Compilation.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. We will be looking what happens, when **JVM** runs the code!
 
-<div align="center">
-    <img src="What_Happens_In_Jvm.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="What_Happens_In_Jvm.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. `Main.java` gets compiled into `Main.class`.
@@ -25,8 +35,13 @@ Just In Time Compilation and the Code Cache.
 - **JVM** is not simply interpreter!
     - **JVM** contains **features** and **algorithms** to enhance the speed of running the **byte code**!
 
-<div align="center">
-    <img src="Example_Of_Other_Interpretented_Language.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="Example_Of_Other_Interpretented_Language.gif"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. **PHP**, is not complied, but interpretented at runtime with the **Apache web server**!
@@ -45,10 +60,15 @@ Just In Time Compilation and the Code Cache.
 > [!NOTE]
 > 📝 We will be comparing different **byte code** from different languages! 📝
 
-# The concept of "Just In Time Compilation".
+# The concept of "Just In Time Compilation". ✅
 
-<div align="center">
-    <img src="JVM_Bytecode_Running.gif"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="JVM_Bytecode_Running.gif"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. Java would be run these codes as one at the time!
@@ -58,8 +78,13 @@ Just In Time Compilation and the Code Cache.
 - For this reason, **Java** came up with the solution!
     - **JIT** (**J**ust **I**n **T**ime compilation)
 
-<div align="center">
-    <img src="JVM_JIT.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="JVM_JIT.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. **JIT** compiler inside the **JVM** that would check which methods or loops, would be ran most often and compile those into **native system code**!
@@ -69,8 +94,13 @@ Just In Time Compilation and the Code Cache.
 
 - You could see, **slight downside** if **JIT compilation** taking place, when resources are limited!
 
-<div align="center">
-    <img src="JIT_Implications.PNG"  alt="Java threads." width="700"/>
+<div 
+align="center">
+    <img 
+	src="JIT_Implications.PNG"  
+	alt="Java threads." 
+	width="700"
+	/>
 </div>
 
 1. There are two **same methods**.
@@ -79,7 +109,7 @@ Just In Time Compilation and the Code Cache.
 
 - From perspective of programmer, we can compile any method or loop into **native machine code**!
 
-# Introducing the first example project.
+# Introducing the first example project. ✅
 
 > [!NOTE]
 > 📝 There is **JVM flag** to inspect, which parts are going to be compiled to **machine code**! 📝
@@ -141,16 +171,26 @@ public class PrimeNumbers {
 
 - We need to give runnable arguments, for this example!
 
-<div align="center">
-    <img src="Giving_Runnable_Arguments.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Giving_Runnable_Arguments.PNG"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. We will be giving runnable arguments! Here is example in **IntelliJ**!
 
 - We can see the **JIT** compilation experiment running inside **IntelliJ**:
 
-<div align="center">
-    <img src="JIT_Compilation_Example_Running_Inside_IntelliJ.gif"  alt="Java threads." width="800"/>
+<div 
+align="center">
+    <img 
+	src="JIT_Compilation_Example_Running_Inside_IntelliJ.gif"  
+	alt="Java threads." 
+	width="800"
+	/>
 </div>
 
 1. We can see the logs, in regard to the argument which we have been provided!
@@ -160,7 +200,6 @@ public class PrimeNumbers {
 ````Bash
 [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]
 ````
-
 
 - add here the cmd running things todo
 
@@ -227,10 +266,15 @@ public class Main {
 ````
 </details>
 
-# Finding out which methods are being compiled in our applications.
+# Finding out which methods are being compiled in our applications. ✅
 
-<div align="center">
-    <img src="Compiler_Flags.PNG"  alt="Java threads." width="800"/>
+<div 
+align="center">
+    <img 
+	src="Compiler_Flags.PNG"  
+	alt="Java threads." 
+	width="800"
+	/>
 </div>
 
 1. We have the following flag for **JVM** `-XX:+PrintCompilation`.
@@ -250,16 +294,26 @@ public class Main {
 
 - We can inspect `java -XX:+PrintCompilation Main 10`
 
-<div align="center">
-    <img src="Providing_VM_Args_To_JVM_And_Providing_Runnable_Arguments.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Providing_VM_Args_To_JVM_And_Providing_Runnable_Arguments.PNG"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. We can provide the **VM argument** to **JVM**.	
 	- In **IntelliJ**, there is `Modify Options`, where one can see the `Add VMM options`!
 2. We can provide **program arguments** to the Java program!
 
-<div align="center">
-    <img src="Java_HotSpot_JIT_Compiler_Method_Profiling_Log.gif"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Java_HotSpot_JIT_Compiler_Method_Profiling_Log.gif"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. You can see the program log: `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]`.
@@ -519,8 +573,13 @@ open="true"> HUGE - <b>Interpreter method profiling log!</b> </summary>
 
 - We will look at the logs, which the **JIT** interpretender method profiling tool has created for us:
 
-<div align="center">
-    <img src="Understanding_The_JIT_Interpreter_Method_Profiling_Log.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Understanding_The_JIT_Interpreter_Method_Profiling_Log.PNG"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. **First Column**: the timing after the **JVM** have been started, in **milliseconds**!
@@ -675,14 +734,24 @@ public class Main {
 }
 ````
 
-<div align="center">
-    <img src="Java_HotSpot_JIT_Compiler_Method_Profiling_Log_With_More_Results.gif"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Java_HotSpot_JIT_Compiler_Method_Profiling_Log_With_More_Results.gif"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. This example was done with the **5000** results is with **prime numbers**.
 
-<div align="center">
-    <img src="Understanding_The_JIT_Interpreter_Method_Profiling_Log_More_Complex_Version.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Understanding_The_JIT_Interpreter_Method_Profiling_Log_More_Complex_Version.PNG"
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. Now, we can see **our methods**, which exists in our code!
@@ -1039,10 +1108,15 @@ public class Main {
 ````
 </details>
 
-# The C1 and C2 Compilers and logging the compilation activity
+# The C1 and C2 Compilers and logging the compilation activity. ✅
 
-<div align="center">
-    <img src="JVM_JIT_Compilers.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="JVM_JIT_Compilers.PNG"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 - There are two **compilers** in the **JVM** called `c1` and `c2`.
@@ -1061,8 +1135,13 @@ public class Main {
 		- The **JVM** has decided that this method have been run, very much and **decided**, that it needs to be complied to the **fastest level** of execution as possible!
 			- This was done with the **C2** compiler, since it was tier 4 compilation.
 
-<div align="center">
-    <img src="Different_Compilation_Levels_Being_Run_For_The_Most_Common_Methods.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Different_Compilation_Levels_Being_Run_For_The_Most_Common_Methods.PNG"
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
 
 1. We can see here the two different level of compilations ran for the `PrimeNumber:isPrime(...)` method!
@@ -1074,8 +1153,12 @@ public class Main {
 > Produce a detailed **XML** *log file of all* **JIT** *compilation activity*:
 >	`java -XX:+LogCompilation`. 💡
 
-<div align="center">
-    <img src="Java_HotSpot_JIT_Compiler_Method_Profiling_Log_With_Log_File_From_The_LogCompilation_Flag.gif" alt="java performance boost." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Java_HotSpot_JIT_Compiler_Method_Profiling_Log_With_Log_File_From_The_LogCompilation_Flag.gif" alt="java performance boost." 
+	width="600"
+	/>
 </div>
 
 1. We can see that the logs are generated to the separate file! 
@@ -1096,20 +1179,26 @@ public class Main {
 	<nmethod compile_id='212' compile_kind='osr' compiler='c2' level='4' entry='0x000001a3496b59a0' size='1440' address='0x000001a3496b5810' relocation_offset='352' insts_offset='400' stub_offset='1208' scopes_data_offset='1256' scopes_pcs_offset='1320' dependencies_offset='1416' nul_chk_table_offset='1424' oops_offset='1232' metadata_offset='1240' method='org.java.se.PrimeNumbers isPrime (Ljava/lang/Integer;)Ljava/lang/Boolean;' bytes='35' count='2801' backedge_count='535393' iicount='2801' stamp='0.248'/>
 	````
 
-# Tuning the code cache size.
+# Tuning the code cache size. ✅
 
 - There will be problem ahead, the **code cache** has its limitation in **size**!
 	- In larger application, some **methods** can be removed from the **code cache**, for other to fit in!
 
-<div align="center">
-    <img src="Tuning_The_Code_Cache.PNG"  alt="Java threads." width="600"/>
+<div 
+align="center">
+    <img 
+	src="Tuning_The_Code_Cache.PNG"  
+	alt="Java threads." 
+	width="600"
+	/>
 </div>
+
 
 1. If the code cache is getting full, one will get following message! This is **warning** message, not **error**!
 2. Flags for the **code cache** size!
 
 > [!WARNING]
-> We can see the following error: VM warning: **CodeCache** is full. Compiler has been disabled.
+> 🛑 We can see the following error: VM warning: **CodeCache** is full. Compiler has been disabled. 🛑
 
 ````Bash
 CodeHeap 'non-profiled nmethods': size=120000Kb used=96Kb max_used=96Kb free=119903Kb
@@ -1140,6 +1229,6 @@ CodeHeap 'non-nmethods': size=5760Kb used=1296Kb max_used=1313Kb free=4464Kb
 
 - Todo the example of code cache size if not sleepy.
 
-# Remotely monitoring the code cache with.
+# Remotely monitoring the code cache with. ✅
 
 - TOdo if uselfull.

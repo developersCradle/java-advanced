@@ -1,4 +1,4 @@
-# Section 12: Lambda and Collections in depth. 
+# Section 12: Lambda and Collections in depth. ✅
 
 Lambda and Collections in depth.
 

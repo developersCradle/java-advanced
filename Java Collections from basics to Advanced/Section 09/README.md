@@ -1,11 +1,11 @@
-# Section 09: Queues. 
+# Section 09: Queues. ✅
 
 Queues.
 
 # What I Learned.
 
-# Queue Interface.
+# Queue Interface. ✅
 
-# PriorityQueue.
+# PriorityQueue. ✅
 
-# Summary.
+# Summary. ✅

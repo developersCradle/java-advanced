@@ -1,13 +1,18 @@
-# Chapter 21 - How Maps Work.
+# Chapter 21 - How Maps Work. ✅
 
 Chapter 21 - How Maps Work.
 
 # What I learned.
 
-# How Hashmaps Work - part 1.
+# How Hashmaps Work - part 01. ✅
 
-<div align="center">
-	<img src="hashMapDesc.PNG" alt="picture of the course" width="600"/>
+<div 
+align="center">
+	<img 
+	src="hashMapDesc.PNG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="600"
+	/>
 </div>
 
 - **HashMap**, will be working internally with `HashCode`.
@@ -21,10 +26,14 @@ Chapter 21 - How Maps Work.
         - **HashMap** size of **100** items.
     - Retrieving time will be the **SAME!**.
 
-<div align="center">
-	<img src="hashMapWorking.PNG" alt="picture of the course" width="500"/>
+<div 
+align="center">
+	<img 
+	src="hashMapWorking.PNG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
-
 
 1. Will represents of the **Book**.
 2. The `id` will be `key`. This could be any Object, not just **Integer**.
@@ -44,12 +53,17 @@ Chapter 21 - How Maps Work.
     - This internal size of is handled by **Java** and the size of the **HashMap** can be accessed by `map.size()`.
     - [Some place to check the HashMap](https://en.wikipedia.org/wiki/Hash_table).
 
-# The role of the Hashcode.
+# The role of the Hashcode. ✅
 
 - Every **Java Object** has the `hashCode()`.
 
-<div align="center">
-	<img src="hashMapWithTheString.GIF" alt="picture of the course" width="500"/>
+<div 
+align="center">
+	<img 
+	src="hashMapWithTheString.GIF" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 
@@ -59,17 +73,27 @@ Chapter 21 - How Maps Work.
 3. `HashCode` of this Object is. In this case its **String**. 
 4. Bucket number `4` is chosen for the `Little Women`.
 
-# How Hashmaps Work - part 2.
+# How Hashmaps Work - part 02.✅
 
-<div align="center">
-	<img src="hashMap.JPG" alt="picture of the course" width="500"/>
+<div 
+align="center">
+	<img 
+	src="hashMap.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. There is **chance** that all **Objects** will be stored inside bucket **4**. Even thought, the **hash codes** are different, the operation yield same **bucket**.
     - So there can be multiple **objects** inside one bucket!
 
-<div align="center">
-	<img src="hashMapArray.JPG" alt="picture of the course" width="500"/>
+<div 
+align="center">
+	<img 
+	src="hashMapArray.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. Bucket contains **Linked List** of objects (Not the Java **Linked List**, but similar).
@@ -80,14 +104,24 @@ Chapter 21 - How Maps Work.
 - [Example of Load Factor](https://www.baeldung.com/java-hashmap-load-factor).
 > The **Load factor** is the measure that decides when to increase the capacity of the Map. The default load factor is **75%** of the capacity.
 
-<div align="center">
-	<img src="loadFactor.JPG" alt="picture of the course" width="500">
+<div 
+align="center">
+	<img 
+	src="loadFactor.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. If the **HashMap** have occupied 75% of the size, it is reconsidered to be **full!**.
 
-<div align="center">
-	<img src="hashCodeGrowing.JPG" alt="picture of the course" width="500">
+<div 
+align="center">
+	<img 
+	src="hashCodeGrowing.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. This will **HashMap** will grow **double** its size.
@@ -96,18 +130,28 @@ Chapter 21 - How Maps Work.
 2. When **HashMap** grows, the positions **need** to be **re-evaluated**.
     - This means, the **modulus** gives different answer, since `size` is now **double**.
 
-# Specifying the initial size and factor of a HashMap.
+# Specifying the initial size and factor of a HashMap. ✅
 
-<div align="center">
-	<img src="hashMapExample.JPG" alt="picture of the course" width="500">
+<div 
+align="center">
+	<img 
+	src="hashMapExample.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. How big it is from begging.
     - **Size** of array is always power of **two**, so size of array will be `2^19 = 524288`. So array of is at least `500000`, in this case it will be `524288`!
 2. Load Factor, how full it's should get, until it resizes.
 
-<div align="center">
-	<img src="loadFactorInDebug.JPG" alt="picture of the course" width="500"/>
+<div 
+align="center">
+	<img 
+	src="loadFactorInDebug.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. We can see the `load factor` in **debug** mode.
@@ -117,7 +161,7 @@ Chapter 21 - How Maps Work.
 > **HashMap** stores and retrieves entries in constant time **O(1)**.
 - Test program for `1000 000` of items.
 
-```
+```Java
 package hashMapExample;
 
 import java.util.Date;
@@ -150,8 +194,7 @@ public class Main {
 - We experiment the same with **initial size** with **500000**, this reduces need for **re-sizing**.
     - Example below:
 
-```
-
+```Java
 package hashMapExample;
 
 import java.util.Date;
@@ -184,7 +227,7 @@ public class Main {
 - Let's try inputting **Load factor** to `0.9f`.
     - Example code below:
 
-```
+```Java
 package hashMapExample;
 
 import java.util.Date;
@@ -192,7 +235,6 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Main {
-
 
 	    public static void main(String[] args) {
 
@@ -219,12 +261,17 @@ public class Main {
 
 - Don't put too big number for **HashMap**. It will take too much **memory** and, one would never use the full size of **HashMap**.
 
-# HashMap Performance.
+# HashMap Performance. ✅
 
 - **Case:** we want to `retrieve` Book from its `key`.
 
-<div align="center">
-	<img src="hashMapFirstAndLast.JPG" alt="picture of the course" width="500">
+<div 
+align="center">
+	<img 
+	src="hashMapFirstAndLast.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 1. **Java** wants to calculate `hashCode` for that **key**. Take **modulus** of that **key** with **size** of **underlying array**.
@@ -242,18 +289,23 @@ Find entry in the array, at that point.
 
 
 > [!CAUTION]
-> TODO, return here when get clarify for size operation!
+> ⚠️ TODO, return here when get clarify for size operation! ⚠️
 
 - Large is faster to navigate inside **array** or inside the **Linked List**.
 
 - TODO do this later.
 
-# The rules for Hashcodes.
+# The rules for Hashcodes. ✅
 
 - All this works fine, when the `Objects` or `Strings` has their own **hash codes**. 
 
-<div align="center">
-	<img src="goodRangeHashCode.JPG" alt="picture of the course" width="500">
+<div 
+align="center">
+	<img 
+	src="goodRangeHashCode.JPG" 
+	alt="Java application performance tuning and memory management course!" 
+	width="500"
+	/>
 </div>
 
 

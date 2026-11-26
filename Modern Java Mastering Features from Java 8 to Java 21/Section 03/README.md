@@ -1,10 +1,10 @@
-# Section 03: Local Set Up.
+# Section 03: Local Set Up. ✅
 
 Local Set Up.
 
 # What I Learned.
 
-# Java Installation.
+# Java Installation. ✅
 
 - We will install latest the **Java** in this episode.
 
@@ -12,14 +12,24 @@ Local Set Up.
 
 - [Repo where is the SDK man](https://github.com/dilipsundarraj1/modern-java).
 
-<div align="center">
-    <img src="sdkManProvidedJavaVersionsProviders.PNG"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+    <img 
+    src="sdkManProvidedJavaVersionsProviders.PNG"  
+    alt="Java Advanced Course." 
+    width="500"
+    />
 </div>
 
  1. You can see that what **SDK** versions and **providers** you could be installed using **SDK Man**.
 
-<div align="center">
-   <img src="sdkManUsage.PNG"  alt="Java Advanced Course." width="500"/>
+<div 
+align="center">
+   <img 
+   src="sdkManUsage.PNG" 
+   alt="Java Advanced Course." 
+   width="500"
+   />
 </div>
 
  1. The **full potential** comes from this, we just need to issue one command to change the **SDK**.

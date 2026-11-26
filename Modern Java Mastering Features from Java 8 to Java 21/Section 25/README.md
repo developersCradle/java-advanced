@@ -1,4 +1,4 @@
-# Section 25: Pattern Matching.
+# Section 25: Pattern Matching. ✅
 
 Pattern Matching.
 

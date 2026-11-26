@@ -138,7 +138,8 @@ align="center">
 align="center">
     <img 
     src="Performing_Lifetime_Type_Operations_Third_Initialization.PNG"
-    alt="Java JVM course!" width="500"
+    alt="Java JVM course!"
+    width="500"
     />
 </div>
 

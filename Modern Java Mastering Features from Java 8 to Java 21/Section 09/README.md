@@ -1,23 +1,28 @@
-# Section 09: Lambdas and Local variables (Effectively Final). 
+# Section 09: Lambdas and Local variables (Effectively Final). ✅
 
 Lambdas and Local variables (Effectively Final).
 
 # What I Learned.
 
-# Lab : Local Variables in Lambda Expression.
+# Lab : Local Variables in Lambda Expression. ✅
 
 - Example code is from. [Example Lambda Reference](
 https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/lambda/LambdaVariable1.java).
 
-<div align="center">
-    <img src="lambdasAndLocalVariables.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="lambdasAndLocalVariables.PNG"  
+    alt="java advanced" 
+    width="500"
+    />
 </div>
 
 1. **Local Variables**
     - **Variable** declared inside method.
 2. As summary **Lambda Expression**, has **two** restrictions:
     - The **First** restriction is that you cannot use same local variable name `i`. Below the example:
-    ````
+    ````Java
         public static void main(String[] args) {
 
             int i=0; // Repeated variable name not allowed.
@@ -32,7 +37,7 @@ https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/l
     
     - The **Second** is that, you are not allowed to **re-assign** value to a local variable `value=6;`. Below the example:
 
-    ````
+    ````Java
     package com.learnJava.lambdas;
 
     import java.util.function.Consumer;
@@ -55,7 +60,7 @@ https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/l
     }
     ````
 
-# Effectively Final Variables in Lambda and its advantages.
+# Effectively Final Variables in Lambda and its advantages. ✅
 
 - Example code is from. [Example Lambda Variable](
 https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/lambda/LambdaVariable2.java).
@@ -66,7 +71,7 @@ https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/l
 
 - Not effectively final: 
 
-````
+````Java
 public class Demo {
     public static void main(String[] args) {
         String name = "Alice";
@@ -78,6 +83,11 @@ public class Demo {
 }
 ````
 
-<div align="center">
-    <img src="advantagesOfTheEffectiveFinal.PNG"  alt="java advanced" width="500"/>
+<div 
+align="center">
+    <img 
+    src="advantagesOfTheEffectiveFinal.PNG"
+    alt="java advanced" 
+    width="500"
+    />
 </div>
