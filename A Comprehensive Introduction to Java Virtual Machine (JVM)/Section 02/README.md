@@ -150,7 +150,7 @@ align="center">
 
 - The **order**, which the initialization takes place:
     - Superclass initialization → Subclass initialization → Object creation.
-
+todo heikki important
 - An `interface` is **initialized** when one of its initialization-triggering actions occurs.
     > **Important:** Initializing an interface does not automatically initialize **its parent** interfaces. However, when a class is initialized, its superinterfaces that declare default methods are initialized first (including relevant superinterfaces in the hierarchy).
 

@@ -217,6 +217,237 @@ align="center">
         ````
 
 # Demo: Reflection. ✅
+- We will have the following data class `Used.java`:
+    ````Java
+        package Coding_Exercise;
+
+        public class User {
+            private int id;
+            private String name;
+            private String email;
+            private String gender;
+            private String userType;
+            User() {
+            }
+            User (int id, String name, String email, String gender, String userType) {
+                this.id = id;
+                this.name = name;
+                this.email = email;
+                this.gender = gender;
+                this.userType = userType;
+            }
+            public boolean saveWebLink(String url, String title) {
+            System.out.println("\nSaving new WebLink ...");
+            System.out.println("WebLink URL: " + url);
+            System.out.println("Title: " + title);
+            return true;
+            }
+            public void postBookmarkReview(int bookmarkId, String bookmarkType, String review) {
+                System.out.println("\nPosting a bookmark review ...");
+                System.out.println("bookmarkId: " + bookmarkId);
+                System.out.println("bookmarkType: " + bookmarkType);
+                System.out.println("review: " + review);
+                System.out.println("Approved?: NO");
+            }
+        }
+    ````
+- Lest go with the **three ways** to access the **class object**:
+    - **First** is using the `objectRef.getClass()`!
+        ```Java
+            // Using objectRef.getClass().
+            String[] strArray = {"a", "b", "c"};
+            System.out.println("\nstrArray.getClass().getName(): " + strArray.getClass().getName());
+        ```
+    - **Second** is using the `Class.forName(...)`!
+        - With the fully **qualified name**!
+            - Also, there is printing any **meta information**!
+                ```Java
+                // Using for Class.forName.
+                Class clazz = null;
+                try {
+                    clazz = Class.forName("com.semanticsquare.jvm.User");		    
+                } catch(ClassNotFoundException e) {
+                    System.out.println("\nCan't find class ...");		
+                }		
+                System.out.println("\nclazz.getName(): " + clazz.getName());
+                System.out.println("clazz.isInterface(): " + clazz.isInterface());
+                System.out.println("clazz.getInterfaces(): " + clazz.getInterfaces().length);
+                System.out.println("clazz.getSuperclass().getName(): " + clazz.getSuperclass().getName());
+                ```
+        - There is check about the **Exception is thrown** as `Class.forName(...)` cannot be **used on primitives**!
+            - As reminder, `.forName(...)` does **not work** with the **primitives**:
+            <div 
+            align="center">
+                <img 
+                src="Does_Not_Work_With_Primitives.PNG"
+                alt="Java JVM course!" 
+                width="300"
+                />
+            </div>
+            
+            - Example to test this case:
+                ```Java
+                // Exception is thrown as Class.forName cannot be used on primitives.
+                try {
+                    System.out.println("\nClass.forName(\"boolean\").getName(): " + Class.forName("boolean").getName());
+                } catch(ClassNotFoundException e) {
+                    System.out.println("\nClassNotFoundException due to Class.forName(\"boolean\").getName()");		
+                }			
+                ```
+    - **Third** is using the `.class`!
+        ```Java 
+        // Using .class
+        System.out.println("\nint.class.getName(): " + int.class.getName());
+        ```
+<br>
+
+> [!NOTE]
+> 📝 **Java Reflection** 📝 allows you to operate in runtime without knowing the **exact class** structure at compile time, following operations:
+>   - Inspect classes.
+>   - Constructors.
+>   - Methods.
+>   - Fields, and even invoke methods dynamically. 
+
+<br>
+
+- Let's explore the **Java Reflection API** in Java.
+    - We are getting instance using **clazz**!
+        - `object = clazz.newInstance(); // MUST HAVE DEFAULT CONSTRUCTOR`.
+    - Let's get all method from **java.lang.reflect**:
+        ```Java
+        	for (Method m : clazz.getDeclaredMethods()) {
+		        System.out.println("Method name: " + m.getName());
+		    if (m.getReturnType() == void.class) {
+		    	System.out.println("Method's return type is void!!! ");
+		    }
+		}
+        ```
+        - We are checking for function for return class of **void** → `void.class`!
+    - Let's get all constructors from **java.lang.reflect**:
+        ````Java
+            for (Constructor c : clazz.getDeclaredConstructors()) {
+                System.out.println("Constructor: " + c.getName() + ", # parameters: " + c.getParameterTypes().length);
+            }
+        ````
+    - Find a one **constructor** and **invoke it** and execute it dynamically using **Java Reflection**:
+        ```Java
+            // Fetch constructor & invoke it.
+            @SuppressWarnings("unchecked")
+            Constructor<User> userConstructor = clazz.getDeclaredConstructor(int.class, String.class, String.class, String.class, String.class);
+            @SuppressWarnings("unchecked")
+            User user = userConstructor.newInstance(101, "john", "john@semanticsquare.com", "male", "user");
+        ```
+    - Find a one **method** and **execute it** dynamically using **Java Reflection**:
+        - We are querying `saveWebLink` method!
+        ```Java
+            // Fetch method & invoke it.
+            @SuppressWarnings("unchecked")
+            Method m = clazz.getDeclaredMethod("saveWebLink", String.class, String.class);
+            Object result = m.invoke(user, "http://www.google.com", "Google");
+            System.out.println("Result of invoking saveWebLink: " + ((Boolean)result).booleanValue());
+        ```
+     
+- todo runnign progrma
+
+
+<details>
+<summary 
+id="Coding_Exercise_01_Simulate_Basic_Unit_Testing_Framework"
+open="true"> 
+<b>Demo: Reflection code!</b> </summary>
+
+# ReflectionDemo.java
+
+```Java
+package Coding_Exercise;
+
+import java.lang.reflect.Constructor;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+
+public class ReflectionDemo {
+	// Class object access demonstration + meta-information access
+	public static void demoClassObjectAccess() {
+	    System.out.println("\nIn demoClassObjectAccess ...");
+	    
+	    // Using objectRef.getClass()
+	 	String[] strArray = {"a", "b", "c"};
+	 	System.out.println("\nstrArray.getClass().getName(): " + strArray.getClass().getName());
+	    
+	    // Using for Class.forName
+	    Class clazz = null;
+	    try {
+		    clazz = Class.forName("com.semanticsquare.jvm.User");		    
+		} catch(ClassNotFoundException e) {
+            System.out.println("\nCan't find class ...");		
+		}		
+		System.out.println("\nclazz.getName(): " + clazz.getName());
+		System.out.println("clazz.isInterface(): " + clazz.isInterface());
+		System.out.println("clazz.getInterfaces(): " + clazz.getInterfaces().length);
+		System.out.println("clazz.getSuperclass().getName(): " + clazz.getSuperclass().getName());
+				
+		// Exception is thrown as Class.forName cannot be used on primitives
+		try {
+		    System.out.println("\nClass.forName(\"boolean\").getName(): " + Class.forName("boolean").getName());
+		} catch(ClassNotFoundException e) {
+            System.out.println("\nClassNotFoundException due to Class.forName(\"boolean\").getName()");		
+		}			
+		
+		// Using .class
+		System.out.println("\nint.class.getName(): " + int.class.getName());
+	}
+	
+	// Demonstrates instance creation & method invocation
+	public static void demoCoreReflection(Class clazz) throws InstantiationException, 
+	        IllegalAccessException, NoSuchMethodException, InvocationTargetException{
+	    System.out.println("\nIn demoCoreReflection ...");
+	    
+	    Object object = null;
+		try {
+		    object = clazz.newInstance(); // MUST HAVE DEFAULT CONSTRUCTOR		    
+		} catch(InstantiationException e) {	
+            System.out.println("Can't instantiate ...");		
+		} catch (IllegalAccessException e) {	
+            System.out.println("Can't access ...");		
+		}		
+		System.out.println("object.getClass(): " + object.getClass().getName());
+	    
+		for (Method m : clazz.getDeclaredMethods()) {
+		    System.out.println("Method name: " + m.getName());
+		    if (m.getReturnType() == void.class) {
+		    	System.out.println("Method's return type is void!!! ");
+		    }
+		}
+		for (Constructor c : clazz.getDeclaredConstructors()) {
+		    System.out.println("Constructor: " + c.getName() + ", # parameters: " + c.getParameterTypes().length);
+		}
+		
+		// Fetch constructor & invoke it
+		@SuppressWarnings("unchecked")
+		Constructor<User> userConstructor = clazz.getDeclaredConstructor(int.class, String.class, String.class, String.class, String.class);
+		@SuppressWarnings("unchecked")
+		User user = userConstructor.newInstance(101, "john", "john@semanticsquare.com", "male", "user");
+		
+		// Fetch method & invoke it
+	    @SuppressWarnings("unchecked")
+		Method m = clazz.getDeclaredMethod("saveWebLink", String.class, String.class);
+		Object result = m.invoke(user, "http://www.google.com", "Google");
+		System.out.println("Result of invoking saveWebLink: " + ((Boolean)result).booleanValue());
+	}
+	
+	public static void main(String[] args) throws Exception {
+    	demoClassObjectAccess();		
+		demoCoreReflection(Class.forName("com.semanticsquare.jvm.User"));
+	}
+}
+```
+
+# User.java
+
+```Java
+
+```
+</details>
 
 # Coding Exercise 01: Simulate a Basic Unit Testing Framework ~ Putting reflection into action! ✅
 

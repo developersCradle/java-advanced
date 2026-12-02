@@ -18,26 +18,27 @@ align="center">
     style="width:590px; height:160px;"
     />
 </p>
-
 -->
 
 <p 
 align="center">
     <img 
-    id="studying" 
-    src="Java_Advanced_Caption.png" 
+    src="Java_Advanced_Caption.png"
+    id="Java_Advanced_Caption?trk=public_profile_see-credential" 
+    alt="Java advanced caption!"
     width="900" height="140"
-    />
+    /> <br>
+   <text>☕ Attempt to study <b>Java</b> itself! Some things which are <b>related</b> to advanced level! ☕</text>
 </p>
-
+    
 <p 
 align="center">
     <img 
-    src="Java_Karate_Kid_Repository_Graphics.png" 
-    alt="Java Karate Kid Graphic!" 
+    src="Java_Karate_Kid_Repository_Graphics.png"
+    alt="Java karate kid graphic!"
+    id="Java_Karate_Kid_Repository_Graphics?trk=public_profile_see-credential" 
     width="500" height="350"
-    /><br>
-    Attempt to study <b>Java</b> itself! Some things which are <b>related</b> to advanced level!
+    />
 </p>
 
 - For these courses one should configure **GIT** for handle projects.
@@ -47,8 +48,9 @@ align="center">
 <p 
 align="center">
     <img 
-    src="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption.png" 
-    id="Advanced java topics java reflection master class caption!" 
+    src="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption.png"
+    alt="Advanced java topics java reflection master class caption!"
+    id="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption?trk=public_profile_see-credential" 
     style="height: 110px; width: 900px;"
     />
 </p>
@@ -58,6 +60,7 @@ align="center">
 align="center">
     <img 
     src="Advanced_Java_Topics_Java_Reflection_Master_Class_Description.png"
+    id="Advanced_Java_Topics_Java_Reflection_Master_Class_Description?trk=public_profile_see-credential"
     alt="Advanced java topics java reflection master class description!"
     style="width:690px" 
     />
@@ -224,8 +227,11 @@ align="center">
 
 <summary id="The course structure" open="true"> <b>We will follow this project structure:</b> </summary>
 
-
-<img src="followingStructureForTheCourse.PNG" alt="alt text" width="300"/>
+<img 
+src="followingStructureForTheCourse.PNG" 
+alt="alt text" 
+width="300"
+/>
 
 1. `java-8` is the **project** name.
 2. The **individual** concept is inside **package**. Example `lambdas`.
@@ -267,8 +273,7 @@ align="center">
 
 All course material from *Refactoring into Chain of Responsibility from Legacy Code* by **Włodek Krakowski**
 
-> Add story here <br><br>
-~ *DevelopersCradle*
+> Add story here <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -702,30 +707,12 @@ align="center">
 - [x] [Section 04](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2004#chapter-04---jvm-memory-garbage-collection-and-bytecode-instructions-) - JVM Memory, Garbage Collection, and Bytecode Instructions. ✅
 - [x] [Section 05](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2005#chapter-05---strings--jvm-) - Strings & JVM. ✅
 - [x] [Section 06](https://github.com/developersCradle/java-advanced/tree/main/A%20Comprehensive%20Introduction%20to%20Java%20Virtual%20Machine%20(JVM)/Section%2006#chapter-06---bonus-chapter-) - Bonus Chapter. ✅
+<br>
+- [ ] [Sony Questions](#) - Questions from Sony.
 
 #### Additional stuff.
 
-- [ ] After this answer, the questions from Sony!
-
-<details>
-
-<summary 
-id="Sony_Interview_Questions" 
-open="true"> <i>The requirements, which drove me to pursies this course, from <b>Sony!</b></summary>
-
-<br>
-
-<p 
-align="center">
-    <img 
-    src="Sony_Interview_Questions.PNG" 
-    alt="Sony questions." 
-    width="400"
-    />
-</p>
-
-</details>
-
+- todo add here
 <!-- 
 todo finish these ones
 * **Section 02** - Lifetime of a Type.
@@ -747,17 +734,14 @@ todo finish these ones
         * [Quiz 03: Chapter Quiz](#).
 
 
-<!-- 
 <p 
 align="center">
     <img 
-    src="A_Comprehensive_Introduction_To_Java_Virtual_Machine_(JVM)_Caption.png"
-    alt="course intros"
-    style="width:990px;height:110px;"
+    src="JVM_Anatomy Quarks_Pixel_Caption.png"
+    alt="JVM anatomy quarks pixel caption!"
+    style="width:990px;height:220px;"
     />
-</p> -->
-
-# JVM ANATOMY QUARKS.
+</p>
 
 <p align="center">
     <img
