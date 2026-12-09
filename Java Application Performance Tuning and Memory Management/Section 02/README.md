@@ -1127,7 +1127,7 @@ align="center">
 	- This is based on the profiling, which have been done.
 
 > [!IMPORTANT]  
-> ⚠️ Every method compiled by **C1**, **C2**, or via **OSR** is stored as **native machine code** inside the **code cache**. ⚠️
+> ⁉️ Every method compiled by **C1**, **C2**, or via **OSR** is stored as **native machine code** inside the **code cache**. ⁉️
 
 - From previous examples, we can see there are **two** compilations being done for the method `isPrime(...)`. They both have different code compilation level:
 	- **First**: `324  233       3       org.java.se.PrimeNumbers::isPrime (35 bytes)`

@@ -191,7 +191,7 @@ align="center">
 2. If there are multiple lines inside **lambda expression**. You can use `{}`.
 
 > [!CAUTION]
-> ⚠️ Notice the difference between the styles, when assigning to the **functional interface**! ⚠️
+> ⁉️ Notice the difference between the styles, when assigning to the **functional interface**! ⁉️
 
 <div 
 align="center">

@@ -217,6 +217,7 @@ align="center">
         ````
 
 # Demo: Reflection. ✅
+
 - We will have the following data class `Used.java`:
     ````Java
         package Coding_Exercise;
@@ -251,6 +252,7 @@ align="center">
             }
         }
     ````
+
 - Lest go with the **three ways** to access the **class object**:
     - **First** is using the `objectRef.getClass()`!
         ```Java
@@ -294,12 +296,22 @@ align="center">
                     System.out.println("\nClassNotFoundException due to Class.forName(\"boolean\").getName()");		
                 }			
                 ```
+            - The logs for such: `ClassNotFoundException due to Class.forName("boolean").getName()`!
     - **Third** is using the `.class`!
         ```Java 
         // Using .class
         System.out.println("\nint.class.getName(): " + int.class.getName());
         ```
-<br>
+        - The logs for such: `int.class.getName(): int`!
+
+<div 
+align="center">
+    <img 
+    src="Checking_The_Reflection_For_Discoring_Information.gif"
+    alt="Java JVM course!" 
+    width="600"
+    />
+</div>
 
 > [!NOTE]
 > 📝 **Java Reflection** 📝 allows you to operate in runtime without knowing the **exact class** structure at compile time, following operations:
@@ -307,8 +319,6 @@ align="center">
 >   - Constructors.
 >   - Methods.
 >   - Fields, and even invoke methods dynamically. 
-
-<br>
 
 - Let's explore the **Java Reflection API** in Java.
     - We are getting instance using **clazz**!
@@ -346,9 +356,24 @@ align="center">
             Object result = m.invoke(user, "http://www.google.com", "Google");
             System.out.println("Result of invoking saveWebLink: " + ((Boolean)result).booleanValue());
         ```
-     
-- todo runnign progrma
 
+<div 
+align="center">
+    <img 
+    src="Checking_The_Reflection.gif"
+    alt="Java JVM course!" 
+    width="600"
+    />
+</div>
+
+1. There are **two methods**.
+2. There **two methods** class! 
+
+- We are getting:
+    ````Java
+            // Using .class
+            System.out.println("\nint.class.getName(): " + int.class.getName());
+    ````
 
 <details>
 <summary 
@@ -453,27 +478,25 @@ public class ReflectionDemo {
 
 <details>
 <summary 
-id="Coding_Exercise_01_Simulate_Basic_Unit_Testing_Framework"
+id="Coding_Exercise_01_Simulate_Basic_Unit_Testing_Framework_Reflection"
 open="true"> 
-<b>Coding Exercise 01 Simulate Basic Unit Testing Framework! My Answer!</b> </summary>
+<b>Coding Exercise 01 Simulate Basic Unit Testing Framework Reflection!</b> </summary>
 
 <div align="center">
     <img 
-    src="Multithreaded_Exercise_Coding_Exercise_02.PNG"  
-    alt="Java threads." 
+    src="JVM_Exercise_Coding_Exercise_01.PNG"  
+    alt="JVM exercise coding exercise 01 description!" 
     width="600"
     />
 </div>
- 
-```Java
 
-
-```
-
-- **Question 1:** Please implement the `ComplexCalculation`.
+- **Question 1:** implement a very simple version of JUnit using Java Reflection.
     - **Answer:** Below:
+    ```Java
 
-````Java
+    ```
 
-````
 </details>
+
+
+

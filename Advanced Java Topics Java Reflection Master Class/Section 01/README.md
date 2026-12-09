@@ -440,9 +440,7 @@ align="center">
 
 ```Java
 Class booleanType = boolean.class;
-
 Class intType = int.class;
-
 Class doubleType = double.class;
 
 class MyClass {
@@ -635,7 +633,6 @@ align="center">
     width="500"
     />
 </div>
-
 
 
 

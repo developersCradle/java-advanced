@@ -74,7 +74,7 @@ align="center">
     - While they are still part of the Java language (for backward compatibility), they were designed before the official Collections Framework (**JDK 1.2**) existed.
 
 > [!IMPORTANT]
-> ⚠️ Note these **6** interfaces described are representing discrete objects as **single** unit! ⚠️
+> ⁉️ Note these **6** interfaces described are representing discrete objects as **single** unit! ⁉️
 
 <div 
 align="center">
@@ -86,4 +86,4 @@ align="center">
 </div>
 
 > [!IMPORTANT]
-> ⚠️ Note these **Map** describing object in **key-value** pairs! ⚠️
+> ⁉️ Note these **Map** describing object in **key-value** pairs! ⁉️

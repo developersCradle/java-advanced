@@ -196,7 +196,7 @@ public class UserTest {
 > 📝 The `constant pool` is where the **references** and **constants** used by the **bytecode** are stored. 📝
 
 - Constant Pool of the class.
-    ````Cmd
+    ````Bash
     Constant pool:
     #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
     #2 = Class              #4             // java/lang/Object
@@ -257,7 +257,7 @@ public class UserTest {
     - `staff.postAReview("");`.
 
 - Lest's look how it looks in `.class` code! One can see the `.class` for the `staff.postAReview("");`.
-  ````Cmd
+  ````Bash
   16: invokevirtual #39                 // Method com/semanticsquare/oop/User.postAReview:(Ljava/lang/String;)Lcom/semanticsquare/oop/Review;
   ````
   - `invokevirtual` is call for the instance method!
@@ -274,7 +274,7 @@ public class UserTest {
 id="#"
 open="true"> <b>Output of the javap -v UserTest.class, where is Static method and Instance method! </b> </summary>
 
-````Cmd
+````Bash
 $ javap -v UserTest.class
 Classfile /C:/Users/ScoopiDoo/Desktop/git projektit/data-structures-algorithms-a
 nd-java-multithreading-concurrency-performance-optimization/A Comprehensive Intr

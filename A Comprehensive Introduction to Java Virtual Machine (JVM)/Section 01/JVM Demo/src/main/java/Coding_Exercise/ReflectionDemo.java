@@ -5,8 +5,9 @@ import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
 public class ReflectionDemo {
-	// Class object access demonstration + meta-information access
-	public static void demoClassObjectAccess() {
+	// Class object access demonstration + meta-information access.
+	public static void demoClassObjectAccess()
+	{
 	    System.out.println("\n In demoClassObjectAccess ...");
 	    
 	    // Using objectRef.getClass()
@@ -16,16 +17,17 @@ public class ReflectionDemo {
 	    // Using for Class.forName
 	    Class clazz = null;
 	    try {
-		    clazz = Class.forName("com.semanticsquare.jvm.User");		    
+		    clazz = Class.forName("Coding_Exercise.User");
 		} catch(ClassNotFoundException e) {
             System.out.println("\nCan't find class ...");		
-		}		
+		}
+
 		System.out.println("\nclazz.getName(): " + clazz.getName());
 		System.out.println("clazz.isInterface(): " + clazz.isInterface());
 		System.out.println("clazz.getInterfaces(): " + clazz.getInterfaces().length);
 		System.out.println("clazz.getSuperclass().getName(): " + clazz.getSuperclass().getName());
 				
-		// Exception is thrown as Class.forName cannot be used on primitives
+		// Exception is thrown as Class.forName cannot be used on primitives.
 		try {
 		    System.out.println("\nClass.forName(\"boolean\").getName(): " + Class.forName("boolean").getName());
 		} catch(ClassNotFoundException e) {
@@ -36,15 +38,17 @@ public class ReflectionDemo {
 		System.out.println("\nint.class.getName(): " + int.class.getName());
 	}
 	
-	// Demonstrates instance creation & method invocation
+	// Demonstrates instance creation & method invocation.
 	public static void demoCoreReflection(Class clazz) throws InstantiationException, 
-	        IllegalAccessException, NoSuchMethodException, InvocationTargetException{
+	        IllegalAccessException, NoSuchMethodException, InvocationTargetException
+	{
 
 		System.out.println("\n In demoCoreReflection ...");
 	    
 	    Object object = null;
-		try {
-		    object = clazz.newInstance(); // MUST HAVE DEFAULT CONSTRUCTOR		    
+		try
+		{
+		    object = clazz.newInstance(); // MUST HAVE DEFAULT CONSTRUCTOR.
 		} catch(InstantiationException e) {	
             System.out.println("Can't instantiate ...");		
 		} catch (IllegalAccessException e) {	
@@ -52,13 +56,15 @@ public class ReflectionDemo {
 		}		
 		System.out.println("object.getClass(): " + object.getClass().getName());
 	    
-		for (Method m : clazz.getDeclaredMethods()) {
+		for (Method m : clazz.getDeclaredMethods())
+		{
 		    System.out.println("Method name: " + m.getName());
 		    if (m.getReturnType() == void.class) {
 		    	System.out.println("Method's return type is void!!! ");
 		    }
 		}
-		for (Constructor c : clazz.getDeclaredConstructors()) {
+		for (Constructor c : clazz.getDeclaredConstructors())
+		{
 		    System.out.println("Constructor: " + c.getName() + ", # parameters: " + c.getParameterTypes().length);
 		}
 		
@@ -67,7 +73,7 @@ public class ReflectionDemo {
 		Constructor<User> userConstructor = clazz.getDeclaredConstructor(int.class, String.class, String.class, String.class, String.class);
 		@SuppressWarnings("unchecked")
 		User user = userConstructor.newInstance(101, "john", "john@semanticsquare.com", "male", "user");
-		
+
 		// Fetch method & invoke it
 	    @SuppressWarnings("unchecked")
 		Method m = clazz.getDeclaredMethod("saveWebLink", String.class, String.class);
@@ -76,7 +82,7 @@ public class ReflectionDemo {
 	}
 	
 	public static void main(String[] args) throws Exception {
-    	demoClassObjectAccess();		
-		demoCoreReflection(Class.forName("com.semanticsquare.jvm.User"));
+//    	demoClassObjectAccess();
+		demoCoreReflection(Class.forName("Coding_Exercise.User"));
 	}
 }

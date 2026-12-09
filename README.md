@@ -45,16 +45,17 @@ align="center">
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
+# Advanced java topics java reflection master class.
+
 <p 
 align="center">
     <img 
-    src="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption.png"
+    src=""
     alt="Advanced java topics java reflection master class caption!"
     id="Advanced_Java_Topics_Java_Reflection_Master_Class_Caption?trk=public_profile_see-credential" 
     style="height: 110px; width: 900px;"
     />
-</p>
-
+</p> 
 
 <p 
 align="center">
@@ -68,7 +69,7 @@ align="center">
 
 All course material from *Advanced Java Topics: Java Reflection - Master Class* by **Top Developer Academy LLC** and **Michael Pogrebinsky** ©. 
 
->. 🐟🐟🐟 <br><br>
+> .🐟🐟🐟 <br><br>
 ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
@@ -228,8 +229,8 @@ align="center">
 <summary id="The course structure" open="true"> <b>We will follow this project structure:</b> </summary>
 
 <img 
-src="followingStructureForTheCourse.PNG" 
-alt="alt text" 
+src="Following_Structure_For_The_Course.PNG" 
+alt="Following structure for the course!" 
 width="300"
 />
 
@@ -712,7 +713,8 @@ align="center">
 
 #### Additional stuff.
 
-- todo add here
+- todo add here.
+
 <!-- 
 todo finish these ones
 * **Section 02** - Lifetime of a Type.
@@ -732,7 +734,6 @@ todo finish these ones
 * **Section 05** - Strings & JVM.
     * *Quiz*:
         * [Quiz 03: Chapter Quiz](#).
-
 
 <p 
 align="center">

@@ -46,7 +46,7 @@ align="center">
     - Why its important!
 
 > [!IMPORTANT]
-> ⚠️ When **overridden**, both `hashcode()` and the `equal()` should be implemented in same time! ⚠️
+> ⁉️ When **overridden**, both `hashcode()` and the `equal()` should be implemented in same time! ⁉️
 
 <div 
 align="center">
